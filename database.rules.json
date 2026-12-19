@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "admins": {
+      ".write": false,
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid && (!data.parent().exists() || data.child('verifiedTest').val() === true)"
+      }
+    },
+    "_meta": {
+      "connection-test": {
+        "$id": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        }
+      },
+      "bootstrap-probe": {
+        "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid && (!data.parent().exists() || data.child('verifiedTest').val() === true)"
+        }
+      }
+    }
+  }
+}

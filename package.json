@@ -1,0 +1,32 @@
+{
+  "name": "madrasahbd",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MadrasahBD — Next.js application with centralized Firebase configuration (Development: madrasahbd project, Production: customer-provided project)",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "typecheck": "tsc --noEmit",
+    "verify:firebase": "tsx scripts/verify-firebase.mjs",
+    "verify:firebase:report": "tsx scripts/verify-firebase.mjs --markdown"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "firebase-admin": "^12.7.0",
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "server-only": "^0.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

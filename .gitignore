@@ -1,0 +1,29 @@
+# dependencies
+/node_modules
+
+# next.js build output
+/.next
+/out
+next-env.d.ts
+
+# ---- Environment / secrets (কখনো git-এ push করবেন না) ----
+# শুধু .example টেমপ্লেটগুলো git-এ থাকবে
+.env
+.env.*
+!.env.example
+!.env.development.example
+!.env.production.example
+
+# Service account / private keys — কখনো commit বা ZIP-এ যাবে না
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+*.pem
+!config/*.example.ts
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
+
+# verification artifacts
+verification-artifacts/
