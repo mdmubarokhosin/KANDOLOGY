@@ -1,0 +1,2911 @@
+{
+  "$schemaVersion": 2,
+  "site": {
+    "name": "KANDOLOGY",
+    "nameBn": "কাণ্ডোলজি",
+    "url": "https://kandology.mdmubarok.com",
+    "tagline": {
+      "bn": "দুনিয়ার যত কাণ্ড, সব একখানে!",
+      "en": "The world's happenings, all in one place!"
+    },
+    "defaultLanguage": "bn",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "contactEmail": "hello@kandology.mdmubarok.com"
+  },
+  "branding": {
+    "logo": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Logo.png",
+    "logoAlt": {
+      "bn": "কাণ্ডোলজি লোগো",
+      "en": "KANDOLOGY logo"
+    },
+    "coverImages": [
+      "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg",
+      "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_2.jpg"
+    ],
+    "colors": {
+      "deepNavy": "#101D35",
+      "secondaryNavy": "#172B4D",
+      "primaryYellow": "#F5B82E",
+      "white": "#FFFFFF",
+      "darkBackground": "#080F1D",
+      "accentRed": "#E94F37",
+      "mutedText": "#8B95A7"
+    }
+  },
+  "languages": [
+    {
+      "code": "bn",
+      "label": "বাংলা",
+      "htmlLang": "bn-BD",
+      "direction": "ltr"
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "htmlLang": "en",
+      "direction": "ltr"
+    }
+  ],
+  "navigation": {
+    "main": [
+      {
+        "id": "nav-home",
+        "label": {
+          "bn": "হোম",
+          "en": "Home"
+        },
+        "href": "/"
+      },
+      {
+        "id": "nav-brand",
+        "label": {
+          "bn": "ব্র্যান্ড",
+          "en": "The Brand"
+        },
+        "children": [
+          {
+            "id": "nav-about",
+            "label": {
+              "bn": "কাণ্ডোলজি সম্পর্কে",
+              "en": "About KANDOLOGY"
+            },
+            "href": "/about"
+          },
+          {
+            "id": "nav-story",
+            "label": {
+              "bn": "আমাদের গল্প",
+              "en": "Our Story"
+            },
+            "href": "/story"
+          },
+          {
+            "id": "nav-purpose",
+            "label": {
+              "bn": "আমাদের উদ্দেশ্য",
+              "en": "Our Purpose"
+            },
+            "href": "/purpose"
+          }
+        ]
+      },
+      {
+        "id": "nav-identity",
+        "label": {
+          "bn": "মূলনীতি",
+          "en": "Identity"
+        },
+        "children": [
+          {
+            "id": "nav-mission",
+            "label": {
+              "bn": "মিশন",
+              "en": "Mission"
+            },
+            "href": "/mission"
+          },
+          {
+            "id": "nav-vision",
+            "label": {
+              "bn": "ভিশন",
+              "en": "Vision"
+            },
+            "href": "/vision"
+          },
+          {
+            "id": "nav-philosophy",
+            "label": {
+              "bn": "দর্শন",
+              "en": "Philosophy"
+            },
+            "href": "/philosophy"
+          },
+          {
+            "id": "nav-values",
+            "label": {
+              "bn": "মূল্যবোধ",
+              "en": "Values"
+            },
+            "href": "/values"
+          }
+        ]
+      },
+      {
+        "id": "nav-explore",
+        "label": {
+          "bn": "ঘুরে দেখুন",
+          "en": "Explore"
+        },
+        "children": [
+          {
+            "id": "nav-categories",
+            "label": {
+              "bn": "আমরা যা কভার করি",
+              "en": "What We Cover"
+            },
+            "href": "/categories"
+          },
+          {
+            "id": "nav-community",
+            "label": {
+              "bn": "কমিউনিটি",
+              "en": "Community"
+            },
+            "href": "/community"
+          },
+          {
+            "id": "nav-faq",
+            "label": {
+              "bn": "সাধারণ জিজ্ঞাসা",
+              "en": "FAQ"
+            },
+            "href": "/faq"
+          }
+        ]
+      },
+      {
+        "id": "nav-contact",
+        "label": {
+          "bn": "যোগাযোগ",
+          "en": "Contact"
+        },
+        "href": "/contact"
+      }
+    ]
+  },
+  "homepage": {
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero",
+        "enabled": true,
+        "title": {
+          "bn": "দুনিয়ার যত কাণ্ড, সব একখানে!",
+          "en": "The world's happenings, all in one place!"
+        },
+        "subtitle": {
+          "bn": "কাণ্ডোলজি — কৌতূহল, আবিষ্কার আর মজার তথ্যের ডিজিটাল ঘর",
+          "en": "KANDOLOGY — a digital home for curiosity, discoveries and fun knowledge"
+        },
+        "body": {
+          "bn": "দুনিয়ার অদ্ভুত-অবাক বিষয়, বিজ্ঞান, প্রযুক্তি, ইতিহাস, সংস্কৃতি — সবকিছু একসাথে, সুন্দরভাবে গুছিয়ে।",
+          "en": "Odd wonders, science, technology, history, culture — everything gathered beautifully in one place."
+        },
+        "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg",
+        "cta": {
+          "label": {
+            "bn": "কাণ্ডোলজি ঘুরে দেখুন",
+            "en": "Explore KANDOLOGY"
+          },
+          "href": "/about"
+        },
+        "ctaSecondary": {
+          "label": {
+            "bn": "আমরা যা কভার করি",
+            "en": "What We Cover"
+          },
+          "href": "/categories"
+        }
+      },
+      {
+        "id": "intro",
+        "type": "intro",
+        "enabled": true,
+        "title": {
+          "bn": "স্বাগতম কাণ্ডোলজিতে!",
+          "en": "Welcome to KANDOLOGY!"
+        },
+        "subtitle": {
+          "bn": "Stay Curious. Stay Informed. Stay KANDOLOGICAL!",
+          "en": "Stay Curious. Stay Informed. Stay KANDOLOGICAL!"
+        },
+        "body": {
+          "bn": "কাণ্ডোলজি একটি সৃজনশীল বাংলাদেশি ডিজিটাল কনটেন্ট ব্র্যান্ড — যেখানে দুনিয়ার আশ্চর্যজনক ঘটনা, অজানা গল্প, আবিষ্কার আর মজার জ্ঞান একসাথে থাকে।",
+          "en": "KANDOLOGY is a creative Bangladeshi digital content brand — a home for astonishing happenings, unknown stories, discoveries and delightful knowledge."
+        }
+      },
+      {
+        "id": "what-is",
+        "type": "whatIs",
+        "enabled": true,
+        "title": {
+          "bn": "কাণ্ডোলজি কী?",
+          "en": "What is KANDOLOGY?"
+        },
+        "subtitle": {
+          "bn": "একটি নাম, একটি ভাবনা",
+          "en": "One name, one idea"
+        },
+        "body": {
+          "bn": "‘কাণ্ড’ শব্দে লুকিয়ে আছে ঘটনা, ঘাটাঘাটি আর গল্প — সেই কাণ্ডের সাথে ‘-লজি’ মেলায় অধ্যয়নের ভাব। অর্থাৎ কাণ্ডোলজি হলো দুনিয়ার কাণ্ডগুলোর এক গোছানো, মজাদার আর বিশ্বাসযোগ্য ভাণ্ডার — যেখানে প্রতিটি বিষয় সহজ ভাষায়, প্রেক্ষাপটসহ বলা হয়।",
+          "en": "“Kando” carries happenings, exploration and stories; “-ology” adds the sense of study. KANDOLOGY is an organised, delightful and trustworthy treasury of the world's happenings — every topic told in plain language with its context."
+        },
+        "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_2.jpg",
+        "cta": {
+          "label": {
+            "bn": "আমাদের গল্প পড়ুন",
+            "en": "Read Our Story"
+          },
+          "href": "/story"
+        }
+      },
+      {
+        "id": "story-preview",
+        "type": "storyPreview",
+        "enabled": true,
+        "title": {
+          "bn": "আমাদের গল্পের নমুনা",
+          "en": "A Glimpse of Our Story"
+        },
+        "subtitle": {
+          "bn": "ভাবনা থেকে যাত্রা — অধ্যায়গুলোর নমুনা",
+          "en": "From an idea to a journey — a taste of the chapters"
+        },
+        "limit": 3,
+        "cta": {
+          "label": {
+            "bn": "সম্পূর্ণ গল্প পড়ুন",
+            "en": "Read the full story"
+          },
+          "href": "/story"
+        }
+      },
+      {
+        "id": "purpose-vision",
+        "type": "purposeVision",
+        "enabled": true,
+        "title": {
+          "bn": "উদ্দেশ্য ও ভিশন",
+          "en": "Purpose & Vision"
+        },
+        "subtitle": {
+          "bn": "আমরা কেন আছি, আর কোথায় যেতে চাই",
+          "en": "Why we exist, and where we are heading"
+        },
+        "items": [
+          {
+            "id": "purpose",
+            "icon": "bi bi-compass",
+            "title": {
+              "bn": "আমাদের উদ্দেশ্য",
+              "en": "Our Purpose"
+            },
+            "description": {
+              "bn": "কৌতূহল জাগানো, আবিষ্কার ভাগ করা আর জ্ঞানকে মজার করে তোলা — পাঠকের সাথে এগিয়ে চলা।",
+              "en": "Spark curiosity, share discoveries and make knowledge delightful — together with our audience."
+            },
+            "href": "/purpose"
+          },
+          {
+            "id": "vision",
+            "icon": "bi bi-binoculars",
+            "title": {
+              "bn": "আমাদের ভিশন",
+              "en": "Our Vision"
+            },
+            "description": {
+              "bn": "বাংলা ও ইংরেজিতে সমান মানের, সৃজনশীল ও তথ্যপূর্ণ ডিজিটাল অভিজ্ঞতার জন্য একটি বিশ্বস্ত ব্র্যান্ড হয়ে ওঠা।",
+              "en": "To become a trusted brand for creative, informative digital experiences of equal quality in Bangla and English."
+            },
+            "href": "/vision"
+          }
+        ]
+      },
+      {
+        "id": "mission-highlights",
+        "type": "missionHighlights",
+        "enabled": true,
+        "title": {
+          "bn": "মিশনের মূল কথা",
+          "en": "Mission Highlights"
+        },
+        "subtitle": {
+          "bn": "আমরা কীভাবে কাজ করতে চাই",
+          "en": "How we want to work"
+        },
+        "items": [
+          {
+            "id": "m1",
+            "icon": "bi bi-lightbulb",
+            "title": {
+              "bn": "কৌতূহল জাগানো",
+              "en": "Spark curiosity"
+            },
+            "description": {
+              "bn": "প্রতিটি কনটেন্টের লক্ষ্য — পাঠককে ‘ওয়াও!’ বলানো আর প্রশ্ন শুরু করানো।",
+              "en": "Every piece should trigger a “wow!” and start a question."
+            }
+          },
+          {
+            "id": "m2",
+            "icon": "bi bi-translate",
+            "title": {
+              "bn": "দুই ভাষায় সমান মান",
+              "en": "Equal quality in two languages"
+            },
+            "description": {
+              "bn": "বাংলা ও ইংরেজি — প্রতিটি পেজে সমান যত্ন।",
+              "en": "Bangla and English get equal care on every page."
+            }
+          },
+          {
+            "id": "m3",
+            "icon": "bi bi-emoji-smile",
+            "title": {
+              "bn": "মজার শেখা",
+              "en": "Fun learning"
+            },
+            "description": {
+              "bn": "বুঝে শেখা মানে ক্লান্তি নয় — আনন্দ।",
+              "en": "Learning should feel like joy, not effort."
+            }
+          },
+          {
+            "id": "m4",
+            "icon": "bi bi-people",
+            "title": {
+              "bn": "পাঠকের সাথে চলা",
+              "en": "Move with the audience"
+            },
+            "description": {
+              "bn": "পাঠকের প্রশ্ন ও প্রস্তাবই পরবর্তী বিষয় ঠিক করে।",
+              "en": "Reader questions and suggestions shape what comes next."
+            }
+          }
+        ],
+        "cta": {
+          "label": {
+            "bn": "মিশনের বিস্তারিত",
+            "en": "Mission details"
+          },
+          "href": "/mission"
+        }
+      },
+      {
+        "id": "coverage",
+        "type": "coverage",
+        "enabled": true,
+        "title": {
+          "bn": "আমরা যা কভার করি",
+          "en": "What We Cover"
+        },
+        "subtitle": {
+          "bn": "কাণ্ডোলজির কনটেন্ট-থিমগুলো এক নজরে",
+          "en": "KANDOLOGY's content themes at a glance"
+        },
+        "cta": {
+          "label": {
+            "bn": "সব বিভাগ দেখুন",
+            "en": "See all categories"
+          },
+          "href": "/categories"
+        }
+      },
+      {
+        "id": "why",
+        "type": "why",
+        "enabled": true,
+        "title": {
+          "bn": "কেন কাণ্ডোলজি?",
+          "en": "Why KANDOLOGY?"
+        },
+        "subtitle": {
+          "bn": "তথ্যের সমুদ্রে একটি গোছানো ঠিকানা",
+          "en": "A tidy home in an ocean of information"
+        },
+        "items": [
+          {
+            "id": "w1",
+            "icon": "bi bi-box-seam",
+            "title": {
+              "bn": "সব একখানে",
+              "en": "All in one place"
+            },
+            "description": {
+              "bn": "অদ্ভুত থেকে বিজ্ঞান, ইতিহাস থেকে সংস্কৃতি — সব একখানে; আর ট্যাবের ঝাঁক খুলে খুঁজতে হবে না।",
+              "en": "From oddities to science, history to culture — all in one place, so your browser tabs can finally take a rest."
+            }
+          },
+          {
+            "id": "w2",
+            "icon": "bi bi-brush",
+            "title": {
+              "bn": "সুন্দর উপস্থাপনা",
+              "en": "Beautiful presentation"
+            },
+            "description": {
+              "bn": "পড়া মানে শুধু তথ্য নয় — চমৎকারভাবে সাজানো এক অভিজ্ঞতা।",
+              "en": "Reading is not just information — it is a designed experience."
+            }
+          },
+          {
+            "id": "w3",
+            "icon": "bi bi-check2-circle",
+            "title": {
+              "bn": "দায়িত্বশীল ভাষা",
+              "en": "Responsible language"
+            },
+            "description": {
+              "bn": "অতিরঞ্জন নয়, ক্লিকবেট নয় — পরিষ্কার ও সৎ লেখা।",
+              "en": "No exaggeration, no clickbait — clear and honest writing."
+            }
+          },
+          {
+            "id": "w4",
+            "icon": "bi bi-heart",
+            "title": {
+              "bn": "বন্ধুসুলভ ব্র্যান্ড",
+              "en": "A friendly brand"
+            },
+            "description": {
+              "bn": "পাঠক শুধু পাঠক নয় — কমিউনিটির অংশ।",
+              "en": "Readers are not just readers — they are part of the community."
+            }
+          }
+        ]
+      },
+      {
+        "id": "philosophy",
+        "type": "philosophy",
+        "enabled": true,
+        "title": {
+          "bn": "আমাদের দর্শন",
+          "en": "Our Philosophy"
+        },
+        "subtitle": {
+          "bn": "যে ভাবনাগুলোতে আমরা বিশ্বাস করি",
+          "en": "The ideas we believe in"
+        },
+        "items": [
+          {
+            "id": "p1",
+            "icon": "bi bi-search-heart",
+            "title": {
+              "bn": "কৌতূহল আবিষ্কারে নিয়ে যায়",
+              "en": "Curiosity leads to discovery"
+            },
+            "description": {
+              "bn": "প্রতিটি ভালো গল্পের শুরু একটি প্রশ্ন।",
+              "en": "Every good story starts with a question."
+            }
+          },
+          {
+            "id": "p2",
+            "icon": "bi bi-patch-question",
+            "title": {
+              "bn": "প্রশ্নই জ্ঞানের দরজা",
+              "en": "Questions inspire knowledge"
+            },
+            "description": {
+              "bn": "জানা শুরু হয় প্রশ্ন করার সাহস থেকে।",
+              "en": "Knowing begins with the courage to ask."
+            }
+          },
+          {
+            "id": "p3",
+            "icon": "bi bi-stars",
+            "title": {
+              "bn": "তথ্য হওয়া উচিত আকর্ষণীয়",
+              "en": "Information should be engaging"
+            },
+            "description": {
+              "bn": "শুকনো তথ্য নয় — গল্পের মতো, যা পড়তে পড়তে ভালো লাগে।",
+              "en": "Not dry facts — something you enjoy reading."
+            }
+          },
+          {
+            "id": "p4",
+            "icon": "bi bi-palette",
+            "title": {
+              "bn": "সৃজনশীলতায় শেখা আনন্দ হয়",
+              "en": "Creativity makes learning enjoyable"
+            },
+            "description": {
+              "bn": "ডিজাইন ও লেখা মিলেই শেখাটা মজা হয়ে ওঠে।",
+              "en": "Design and writing together make learning a pleasure."
+            }
+          },
+          {
+            "id": "p5",
+            "icon": "bi bi-eye",
+            "title": {
+              "bn": "ভিন্ন দৃষ্টিভঙ্গি গুরুত্বপূর্ণ",
+              "en": "Different perspectives matter"
+            },
+            "description": {
+              "bn": "একই বিষয় অন্য কোণ থেকে দেখাও কিছু শেখায়।",
+              "en": "Seeing the same topic from another angle teaches too."
+            }
+          }
+        ]
+      },
+      {
+        "id": "values",
+        "type": "values",
+        "enabled": true,
+        "title": {
+          "bn": "আমাদের মূল্যবোধ",
+          "en": "Our Values"
+        },
+        "subtitle": {
+          "bn": "আটটি মূলনীতি যা আমাদের চালায়",
+          "en": "Eight principles that drive us"
+        },
+        "items": [
+          {
+            "id": "v1",
+            "icon": "bi bi-search-heart",
+            "title": {
+              "bn": "কৌতূহল",
+              "en": "Curiosity"
+            },
+            "description": {
+              "bn": "জানার আগ্রহই প্রথম ধাপ।",
+              "en": "The desire to know comes first."
+            }
+          },
+          {
+            "id": "v2",
+            "icon": "bi bi-brush",
+            "title": {
+              "bn": "সৃজনশীলতা",
+              "en": "Creativity"
+            },
+            "description": {
+              "bn": "পুরোনো গল্পে নতুন রং।",
+              "en": "New colours on old stories."
+            }
+          },
+          {
+            "id": "v3",
+            "icon": "bi bi-award",
+            "title": {
+              "bn": "খাঁটিত্ব",
+              "en": "Authenticity"
+            },
+            "description": {
+              "bn": "যা আছি, তা-ই বলি — কোনো মেকি নয়।",
+              "en": "We say what we are — no pretence."
+            }
+          },
+          {
+            "id": "v4",
+            "icon": "bi bi-hand-thumbs-up",
+            "title": {
+              "bn": "সম্মান",
+              "en": "Respect"
+            },
+            "description": {
+              "bn": "পাঠক, বিষয় ও মতের প্রতি।",
+              "en": "For readers, topics and opinions."
+            }
+          },
+          {
+            "id": "v5",
+            "icon": "bi bi-mortarboard",
+            "title": {
+              "bn": "শেখা",
+              "en": "Learning"
+            },
+            "description": {
+              "bn": "আমরাও প্রতিদিন শেখছি।",
+              "en": "We learn every day too."
+            }
+          },
+          {
+            "id": "v6",
+            "icon": "bi bi-door-open",
+            "title": {
+              "bn": "খোলামেলা",
+              "en": "Openness"
+            },
+            "description": {
+              "bn": "নতুন ধারণার দরজা সবসময় খোলা।",
+              "en": "Always open to new ideas."
+            }
+          },
+          {
+            "id": "v7",
+            "icon": "bi bi-people",
+            "title": {
+              "bn": "কমিউনিটি",
+              "en": "Community"
+            },
+            "description": {
+              "bn": "পাঠকেরাই ব্র্যান্ডের শক্তি।",
+              "en": "Readers are the brand's strength."
+            }
+          },
+          {
+            "id": "v8",
+            "icon": "bi bi-shield-check",
+            "title": {
+              "bn": "দায়িত্ব",
+              "en": "Responsibility"
+            },
+            "description": {
+              "bn": "শব্দের প্রভাব বুঝে লেখা।",
+              "en": "Writing with awareness of impact."
+            }
+          }
+        ],
+        "cta": {
+          "label": {
+            "bn": "মূল্যবোধের বিস্তারিত",
+            "en": "Values in detail"
+          },
+          "href": "/values"
+        }
+      },
+      {
+        "id": "community",
+        "type": "community",
+        "enabled": true,
+        "title": {
+          "bn": "আমাদের কমিউনিটি",
+          "en": "Our Community"
+        },
+        "body": {
+          "bn": "কাণ্ডোলজির পাঠক শুধু পাঠক নয় — প্রশ্নকর্তা, সংশোধক আর প্রস্তাবদাতা। আপনার প্রশ্ন আর প্রস্তাবই পরের বিষয় ঠিক করে।",
+          "en": "KANDOLOGY readers are not only readers — they ask, correct and suggest. Your questions and ideas shape the next topic."
+        },
+        "cta": {
+          "label": {
+            "bn": "কমিউনিটির পেজে যান",
+            "en": "Visit the community page"
+          },
+          "href": "/community"
+        }
+      },
+      {
+        "id": "social",
+        "type": "social",
+        "enabled": true,
+        "title": {
+          "bn": "সোশ্যাল মিডিয়ায় কাণ্ডোলজি",
+          "en": "KANDOLOGY on Social Media"
+        },
+        "subtitle": {
+          "bn": "প্রতিদিনের কাণ্ডের টুকিটাকি — ফেসবুক ও অন্যান্য প্ল্যাটফর্মে",
+          "en": "Daily doses of kando — on Facebook and beyond"
+        }
+      },
+      {
+        "id": "faq-preview",
+        "type": "faqPreview",
+        "enabled": true,
+        "title": {
+          "bn": "সাধারণ জিজ্ঞাসা",
+          "en": "Frequently Asked Questions"
+        },
+        "subtitle": {
+          "bn": "পাঠকরা যা প্রায়ই জিজ্ঞাসা করেন",
+          "en": "What readers ask us most"
+        },
+        "limit": 4,
+        "cta": {
+          "label": {
+            "bn": "সব প্রশ্ন দেখুন",
+            "en": "See all questions"
+          },
+          "href": "/faq"
+        }
+      },
+      {
+        "id": "final-cta",
+        "type": "finalCta",
+        "enabled": true,
+        "title": {
+          "bn": "আজই শুরু হোক কাণ্ড-বিশ্বের পাঠ!",
+          "en": "Start Exploring Today"
+        },
+        "body": {
+          "bn": "ব্র্যান্ড-গল্প, কনটেন্ট-থিম আর কমিউনিটি — সবকিছু এক জায়গায়।",
+          "en": "The brand story, the content themes and the community — all in one place."
+        },
+        "cta": {
+          "label": {
+            "bn": "কাণ্ডোলজি সম্পর্কে জানুন",
+            "en": "Discover KANDOLOGY"
+          },
+          "href": "/about"
+        }
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "odd-wonder",
+      "name": {
+        "bn": "অদ্ভুত ও অবাক করা বিষয়",
+        "en": "Odd & Astonishing"
+      },
+      "description": {
+        "bn": "পৃথিবীর সবচেয়ে অবিশ্বাস্য কিন্তু সত্যি ঘটনা ও জায়গার গল্প।",
+        "en": "The world's most unbelievable-but-true happenings and places."
+      },
+      "icon": "bi bi-emoji-surprise",
+      "color": "#F5B82E",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "science-discovery",
+      "name": {
+        "bn": "বিজ্ঞান ও আবিষ্কার",
+        "en": "Science & Discovery"
+      },
+      "description": {
+        "bn": "মহাবিশ্ব থেকে ক্ষুদ্র কোষ — বিজ্ঞানের আশ্চর্য আবিষ্কারের সহজ ব্যাখ্যা।",
+        "en": "From the cosmos to the cell — science's wonders explained simply."
+      },
+      "icon": "bi bi-moon-stars",
+      "color": "#4C8DFF",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "tech-innovation",
+      "name": {
+        "bn": "প্রযুক্তি ও উদ্ভাবন",
+        "en": "Technology & Innovation"
+      },
+      "description": {
+        "bn": "গ্যাজেট, কৃত্রিম বুদ্ধিমত্তা আর ভবিষ্যতের ধারণার মজার পাঠ।",
+        "en": "Gadgets, artificial intelligence and ideas of the future — the fun way."
+      },
+      "icon": "bi bi-cpu",
+      "color": "#00A6A6",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "history-mystery",
+      "name": {
+        "bn": "ইতিহাস ও রহস্য",
+        "en": "History & Mystery"
+      },
+      "description": {
+        "bn": "অতীতের গল্প, প্রাচীন সভ্যতা আর আজও রহস্যে মোড়া ঘটনা।",
+        "en": "Stories of the past, ancient civilisations and unsolved mysteries."
+      },
+      "icon": "bi bi-hourglass-split",
+      "color": "#C08A3E",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "earth-nature",
+      "name": {
+        "bn": "পৃথিবী ও প্রকৃতি",
+        "en": "Earth & Nature"
+      },
+      "description": {
+        "bn": "পাহাড় থেকে গভীর সমুদ্র — প্রকৃতির আশ্চর্য জগৎ।",
+        "en": "From mountains to the deep sea — nature's astonishing world."
+      },
+      "icon": "bi bi-globe2",
+      "color": "#2EAD6B",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "society-culture",
+      "name": {
+        "bn": "সমাজ ও সংস্কৃতি",
+        "en": "Society & Culture"
+      },
+      "description": {
+        "bn": "উৎসব, ঐতিহ্য, ভাষা আর মানুষের জীবনযাত্রার রঙিন গল্প।",
+        "en": "Festivals, heritage, language and colourful stories of how people live."
+      },
+      "icon": "bi bi-people",
+      "color": "#F06292",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "fun-entertainment",
+      "name": {
+        "bn": "মজার ঘটনা ও বিনোদন",
+        "en": "Fun & Entertainment"
+      },
+      "description": {
+        "bn": "হাসি খুশির ঘটনা, খেলা, সিনেমা আর বিনোদনের খবর।",
+        "en": "Laugh-out-loud happenings, games, cinema and entertainment."
+      },
+      "icon": "bi bi-emoji-laughing",
+      "color": "#E94F37",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "unknown-curiosity",
+      "name": {
+        "bn": "অজানা তথ্য ও কৌতূহল",
+        "en": "Unknown Facts & Curiosity"
+      },
+      "description": {
+        "bn": "যে তথ্যগুলো স্কুলে পড়ানো হয় না — কিন্তু জানা উচিত।",
+        "en": "The facts school never taught you — but you'll wish it had."
+      },
+      "icon": "bi bi-lightbulb",
+      "color": "#7C6CF0",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "new-ideas",
+      "name": {
+        "bn": "নতুন ধারণা ও ব্যতিক্রমী বিষয়",
+        "en": "New Ideas & the Extraordinary"
+      },
+      "description": {
+        "bn": "ভবিষ্যৎ প্রকল্পের জন্য সংরক্ষিত বিভাগ — খুব শীঘ্রই।",
+        "en": "Reserved for a future project — coming soon."
+      },
+      "icon": "bi bi-stars",
+      "color": "#FF7043",
+      "order": 9,
+      "active": false
+    }
+  ],
+  "popupNotices": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "welcome-notice",
+        "enabled": true,
+        "type": "announcement",
+        "priority": 1,
+        "startAt": null,
+        "endAt": null,
+        "displayFrequency": "once",
+        "intervalHours": null,
+        "maxShowCount": null,
+        "showOn": [
+          "all"
+        ],
+        "excludeRoutes": [],
+        "dismissible": true,
+        "delaySeconds": 2.5,
+        "autoCloseSeconds": null,
+        "title": {
+          "bn": "কাণ্ডোলজিতে স্বাগতম!",
+          "en": "Welcome to KANDOLOGY!"
+        },
+        "message": {
+          "bn": "দুনিয়ার যত কাণ্ড, সব একখানে! বাংলা ও ইংরেজি — দুই ভাষাতেই ঘুরে দেখুন — অবিশ্বাস্য লাগলে চোখ কচলে আবার পড়ুন।",
+          "en": "The world's happenings, all in one place — explore in Bangla or English. If something looks unbelievable, rub your eyes and read it again."
+        },
+        "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Logo.png",
+        "button": {
+          "enabled": true,
+          "label": {
+            "bn": "আরও জানুন",
+            "en": "Learn More"
+          },
+          "url": "/bn/about"
+        }
+      },
+      {
+        "id": "explore-notice",
+        "enabled": true,
+        "type": "promotional",
+        "priority": 5,
+        "startAt": null,
+        "endAt": null,
+        "displayFrequency": "daily",
+        "intervalHours": null,
+        "maxShowCount": 10,
+        "showOn": [
+          "all"
+        ],
+        "excludeRoutes": [
+          "/contact",
+          "/privacy",
+          "/terms"
+        ],
+        "dismissible": true,
+        "delaySeconds": 4,
+        "autoCloseSeconds": 20,
+        "title": {
+          "bn": "আমরা যা কভার করি, জানেন তো?",
+          "en": "Do you know what we cover?"
+        },
+        "message": {
+          "bn": "অদ্ভুত থেকে বিজ্ঞান, ইতিহাস থেকে সংস্কৃতি — ৮টি সক্রিয় থিম এক পেজে!",
+          "en": "Oddities, science, history, culture — 8 active themes on one page!"
+        },
+        "image": null,
+        "button": {
+          "enabled": true,
+          "label": {
+            "bn": "বিভাগসমূহ দেখুন",
+            "en": "See the categories"
+          },
+          "url": "/bn/categories"
+        }
+      },
+      {
+        "id": "event-expired-example",
+        "enabled": false,
+        "type": "important",
+        "priority": 3,
+        "startAt": "2026-11-01T00:00:00+06:00",
+        "endAt": "2026-12-01T23:59:59+06:00",
+        "displayFrequency": "session",
+        "intervalHours": null,
+        "maxShowCount": null,
+        "showOn": [
+          "all"
+        ],
+        "excludeRoutes": [],
+        "dismissible": true,
+        "delaySeconds": 3,
+        "autoCloseSeconds": null,
+        "title": {
+          "bn": "উদাহরণ: মেয়াদোত্তীর্ণ নোটিশ",
+          "en": "Example: expired notice"
+        },
+        "message": {
+          "bn": "এই নোটিশের endAt সময় পেরিয়ে গেছে — তাই কখনোই দেখা যাবে না।",
+          "en": "This notice's endAt has passed — it will never be shown."
+        },
+        "image": null,
+        "button": null
+      }
+    ]
+  },
+  "maintenance": {
+    "enabled": false,
+    "mode": "full",
+    "showToVisitors": true,
+    "allowSearchEngines": false,
+    "startAt": null,
+    "endAt": null,
+    "title": {
+      "bn": "আমরা সাময়িকভাবে রক্ষণাবেক্ষণে আছি",
+      "en": "We'll Be Back Soon!"
+    },
+    "message": {
+      "bn": "কাণ্ডোলজি আরও সুন্দর করতে কাজ চলছে। অনুগ্রহ করে কিছুক্ষণ পর আবার আসুন।",
+      "en": "We're making KANDOLOGY even better. Please check back in a little while."
+    },
+    "logo": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Logo.png",
+    "coverImage": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg",
+    "showCountdown": false,
+    "estimatedEndTime": null,
+    "showSocialLinks": true,
+    "showContact": true
+  },
+  "theme": {
+    "modeControl": {
+      "enabled": true,
+      "defaultMode": "dark",
+      "availableModes": [
+        "light",
+        "dark"
+      ],
+      "showToggle": true,
+      "allowUserPreference": true,
+      "respectSystemPreference": false
+    }
+  },
+  "socialLinks": [
+    {
+      "id": "facebook",
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/kandology",
+      "icon": "bi bi-facebook"
+    },
+    {
+      "id": "youtube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@kandology",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "id": "x",
+      "platform": "X (Twitter)",
+      "url": "https://x.com/kandology",
+      "icon": "bi bi-twitter-x"
+    }
+  ],
+  "contact": {
+    "email": "hello@kandology.mdmubarok.com",
+    "phone": null,
+    "address": {
+      "bn": "ঢাকা, বাংলাদেশ",
+      "en": "Dhaka, Bangladesh"
+    },
+    "responseTime": {
+      "bn": "সাধারণত ২–৩ কর্মদিবসের মধ্যে উত্তর দেওয়া হয়।",
+      "en": "We usually reply within 2–3 working days."
+    },
+    "facebookPage": "https://www.facebook.com/kandology"
+  },
+  "seo": {
+    "defaultTitle": {
+      "bn": "কাণ্ডোলজি — দুনিয়ার যত কাণ্ড, সব একখানে!",
+      "en": "KANDOLOGY — The world's happenings, all in one place!"
+    },
+    "titleTemplate": {
+      "bn": "%s | কাণ্ডোলজি",
+      "en": "%s | KANDOLOGY"
+    },
+    "defaultDescription": {
+      "bn": "কাণ্ডোলজি — অদ্ভুত ও অবাক করা বিষয়, বিজ্ঞান ও আবিষ্কার, প্রযুক্তি, ইতিহাস, সংস্কৃতি আর মজার তথ্যের সৃজনশীল ডিজিটাল ব্র্যান্ড। বাংলা ও ইংরেজি।",
+      "en": "KANDOLOGY — a creative Bangladeshi digital content brand for odd wonders, science, technology, history, culture and fun facts. In Bangla and English."
+    },
+    "keywords": {
+      "bn": [
+        "কাণ্ডোলজি",
+        "অদ্ভুত তথ্য",
+        "বিজ্ঞান",
+        "ইতিহাস",
+        "মজার তথ্য"
+      ],
+      "en": [
+        "KANDOLOGY",
+        "odd facts",
+        "science",
+        "history",
+        "fun facts"
+      ]
+    },
+    "ogImage": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg",
+    "twitterHandle": null,
+    "organization": {
+      "name": "KANDOLOGY",
+      "legalName": "KANDOLOGY",
+      "logo": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Logo.png",
+      "url": "https://kandology.mdmubarok.com",
+      "sameAs": [
+        "https://www.facebook.com/kandology"
+      ]
+    }
+  },
+  "footer": {
+    "about": {
+      "bn": "কাণ্ডোলজি — দুনিয়ার যত কাণ্ড, সব একখানে! অদ্ভুত বিষয়, আবিষ্কার, জ্ঞান আর বিনোদনের সৃজনশীল ডিজিটাল ব্র্যান্ড।",
+      "en": "KANDOLOGY — The world's happenings, all in one place! A creative digital brand for odd wonders, discoveries, knowledge and fun."
+    },
+    "columns": [
+      {
+        "id": "brand",
+        "title": {
+          "bn": "ব্র্যান্ড",
+          "en": "Brand"
+        },
+        "links": [
+          {
+            "label": {
+              "bn": "কাণ্ডোলজি সম্পর্কে",
+              "en": "About"
+            },
+            "href": "/about"
+          },
+          {
+            "label": {
+              "bn": "আমাদের গল্প",
+              "en": "Our Story"
+            },
+            "href": "/story"
+          },
+          {
+            "label": {
+              "bn": "আমাদের উদ্দেশ্য",
+              "en": "Our Purpose"
+            },
+            "href": "/purpose"
+          }
+        ]
+      },
+      {
+        "id": "identity",
+        "title": {
+          "bn": "মূলনীতি",
+          "en": "Identity"
+        },
+        "links": [
+          {
+            "label": {
+              "bn": "মিশন",
+              "en": "Mission"
+            },
+            "href": "/mission"
+          },
+          {
+            "label": {
+              "bn": "ভিশন",
+              "en": "Vision"
+            },
+            "href": "/vision"
+          },
+          {
+            "label": {
+              "bn": "দর্শন",
+              "en": "Philosophy"
+            },
+            "href": "/philosophy"
+          },
+          {
+            "label": {
+              "bn": "মূল্যবোধ",
+              "en": "Values"
+            },
+            "href": "/values"
+          }
+        ]
+      },
+      {
+        "id": "explore",
+        "title": {
+          "bn": "আরও",
+          "en": "More"
+        },
+        "links": [
+          {
+            "label": {
+              "bn": "আমরা যা কভার করি",
+              "en": "What We Cover"
+            },
+            "href": "/categories"
+          },
+          {
+            "label": {
+              "bn": "কমিউনিটি",
+              "en": "Community"
+            },
+            "href": "/community"
+          },
+          {
+            "label": {
+              "bn": "সাধারণ জিজ্ঞাসা",
+              "en": "FAQ"
+            },
+            "href": "/faq"
+          }
+        ]
+      },
+      {
+        "id": "legal",
+        "title": {
+          "bn": "আইনি",
+          "en": "Legal"
+        },
+        "links": [
+          {
+            "label": {
+              "bn": "গোপনীয়তা নীতি",
+              "en": "Privacy Policy"
+            },
+            "href": "/privacy"
+          },
+          {
+            "label": {
+              "bn": "শর্তাবলী",
+              "en": "Terms & Conditions"
+            },
+            "href": "/terms"
+          }
+        ]
+      }
+    ],
+    "copyright": {
+      "bn": "© ২০২৬ কাণ্ডোলজি। সর্বস্বত্ব সংরক্ষিত।",
+      "en": "© 2026 KANDOLOGY. All rights reserved."
+    },
+    "note": {
+      "bn": "Stay Curious. Stay Informed. Stay KANDOLOGICAL!",
+      "en": "Stay Curious. Stay Informed. Stay KANDOLOGICAL!"
+    }
+  },
+  "pages": {
+    "about": {
+      "title": {
+        "bn": "কাণ্ডোলজি সম্পর্কে",
+        "en": "About KANDOLOGY"
+      },
+      "subtitle": {
+        "bn": "কাণ্ড দেখার সাহস, জানার আগ্রহ",
+        "en": "The courage to look, the curiosity to know"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজি কী, কী বোঝায়, কেন তৈরি হলো আর পাঠক কী আশা করতে পারেন — সংক্ষিপ্ত পরিচিতি।",
+        "en": "What KANDOLOGY is, what it stands for, why it was created and what visitors can expect."
+      },
+      "heroImage": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg",
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "কাণ্ডোলজি সম্পর্কে",
+            "en": "About KANDOLOGY"
+          },
+          "subtitle": {
+            "bn": "কাণ্ড দেখার সাহস, জানার আগ্রহ",
+            "en": "The courage to look, the curiosity to know"
+          },
+          "body": {
+            "bn": "একটি সৃজনশীল ডিজিটাল কনটেন্ট ব্র্যান্ড — দুনিয়ার যত কাণ্ড, সব একখানে।",
+            "en": "A creative digital content brand — the world's happenings, all in one place."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "what",
+          "type": "richText",
+          "title": {
+            "bn": "কাণ্ডোলজি কী?",
+            "en": "What is KANDOLOGY?"
+          },
+          "paragraphs": [
+            {
+              "bn": "কাণ্ডোলজি একটি সৃজনশীল বাংলাদেশি ডিজিটাল কনটেন্ট ব্র্যান্ড, যেখানে দুনিয়ার আশ্চর্যজনক ঘটনা, অজানা গল্প, আবিষ্কার আর মজার জ্ঞান গুছিয়ে রাখা হয় — বাংলা ও ইংরেজি দুই ভাষাতেই। নামটি এসেছে ‘কাণ্ড’ শব্দ থেকে; ‘-লজি’ প্রত্যয় যোগ করেছে অধ্যয়নের ভাব।",
+              "en": "KANDOLOGY is a creative Bangladeshi digital content brand gathering the world's astonishing happenings, unknown stories, discoveries and delightful knowledge — in both Bangla and English. The name comes from “kando” (happenings), with “-ology” adding the sense of study."
+            },
+            {
+              "bn": "আমাদের লক্ষ্য সহজ: তথ্যের বিশৃঙ্খল ভিড়ে পাঠককে দেওয়া একটি গোছানো, আনন্দদায়ক আর বিশ্বাসযোগ্য ঠিকানা — যেখানে পড়া মানেই বোঝা, আর বোঝা মানেই আনন্দ।",
+              "en": "Our aim is simple: amid the noise of information, give readers one tidy, delightful and trustworthy home — where reading means understanding, and understanding means joy."
+            }
+          ]
+        },
+        {
+          "id": "why",
+          "type": "richText",
+          "title": {
+            "bn": "কেন কাণ্ডোলজি তৈরি হলো?",
+            "en": "Why was KANDOLOGY created?"
+          },
+          "paragraphs": [
+            {
+              "bn": "একই আশ্চর্যজনক বিষয় খুঁজতে গিয়ে মানুষ দশটি ভিন্ন জায়গায় ঘুরে — অর্ধেক সময় বিজ্ঞাপনে, বাকি সময় অতিরঞ্জিত শিরোনামে। আর যে ভালো লেখা আছে, অনেকগুলোই শুধু ইংরেজিতে। এই দুই সমস্যার সমাধান হিসেবেই কাণ্ডোলজির জন্ম: এক ঠিকানায় সব কাণ্ড, দুই ভাষায় সমান মান।",
+              "en": "Chasing one fascinating topic usually means visiting ten different places — half the time in ads, the rest under exaggerated headlines. And many good pieces exist only in English. KANDOLOGY was born as the answer: every happening in one home, equal quality in two languages."
+            }
+          ]
+        },
+        {
+          "id": "expect",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "পাঠক কী আশা করতে পারেন",
+            "en": "What visitors can expect"
+          },
+          "items": [
+            {
+              "id": "e1",
+              "icon": "bi bi-box-seam",
+              "title": {
+                "bn": "গোছানো বিষয়-ভাণ্ডার",
+                "en": "A tidy treasury"
+              },
+              "description": {
+                "bn": "গুছিয়ে সাজানো কনটেন্ট-থিম।",
+                "en": "Content themes organised by subject."
+              }
+            },
+            {
+              "id": "e2",
+              "icon": "bi bi-translate",
+              "title": {
+                "bn": "দুই ভাষায় সমান মান",
+                "en": "Equal quality in two languages"
+              },
+              "description": {
+                "bn": "বাংলা ডিফল্ট, ইংরেজি পূর্ণ সংস্করণ।",
+                "en": "Bangla default, full English version."
+              }
+            },
+            {
+              "id": "e3",
+              "icon": "bi bi-lightbulb",
+              "title": {
+                "bn": "সহজ ব্যাখ্যা",
+                "en": "Plain explanations"
+              },
+              "description": {
+                "bn": "শিরোনামের বাইরে গিয়ে বোঝানো হয় ‘কেন’।",
+                "en": "We go beyond headlines to explain the why."
+              }
+            },
+            {
+              "id": "e4",
+              "icon": "bi bi-people",
+              "title": {
+                "bn": "পাঠকের কণ্ঠস্বর",
+                "en": "Reader voice"
+              },
+              "description": {
+                "bn": "প্রশ্ন, প্রস্তাব ও মতামত সবসময় স্বাগত।",
+                "en": "Questions, suggestions and feedback are always welcome."
+              }
+            }
+          ]
+        },
+        {
+          "id": "personality",
+          "type": "richText",
+          "title": {
+            "bn": "কাণ্ডোলজির ব্যক্তিত্ব",
+            "en": "KANDOLOGY's personality"
+          },
+          "paragraphs": [
+            {
+              "bn": "আমরা কৌতূহলী ও অন্বেষণপ্রিয় — নতুন বিষয় খুঁজতে ভয় পাই না। সৃজনশীল ও বিনোদনমুখী — শেখাকে মজার করে তুলি। তথ্যপূর্ণ ও যুক্তিসম্মত — বলার আগে ভাবি। আধুনিক ও প্রকাশমুখী — ডিজাইনে ব্র্যান্ডের মেজাজ ফুটিয়ে তুলি। বন্ধুসুলভ ও কমিউনিটি-নির্ভর — পাঠকের সাথে কথা বলি, পাঠকের জন্য কথা বলি। খোলামেলা — ভিন্ন মত ও ভিন্ন দৃষ্টিভঙ্গিকে সম্মান করি।",
+              "en": "We are curious and explorative — unafraid of new topics. Creative and entertaining — we make learning fun. Informative and engaging — we think before we speak. Modern and visually expressive — the design carries the brand's mood. Friendly and community-oriented — we speak with readers, not at them. Open — different ideas and perspectives are respected here."
+            }
+          ]
+        },
+        {
+          "id": "about-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "আমাদের গল্পটা জানতে চান?",
+            "en": "Want the full story?"
+          },
+          "body": {
+            "bn": "ভাবনা থেকে ব্র্যান্ড হওয়া পর্যন্ত যাত্রাটি আমাদের গল্পের পেজে।",
+            "en": "The journey from an idea to a brand lives on Our Story."
+          },
+          "cta": {
+            "label": {
+              "bn": "আমাদের গল্প পড়ুন",
+              "en": "Read Our Story"
+            },
+            "href": "/story"
+          }
+        }
+      ]
+    },
+    "story": {
+      "title": {
+        "bn": "আমাদের গল্প",
+        "en": "Our Story"
+      },
+      "subtitle": {
+        "bn": "একটি নাম, একটি ভাবনা",
+        "en": "One name, one idea"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজি নামের অনুপ্রেরণা, যাত্রার অধ্যায়গুলো আর ভবিষ্যৎ দিকনির্দেশনা।",
+        "en": "The inspiration behind the name, the chapters of the journey and the road ahead."
+      },
+      "heroImage": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_2.jpg",
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের গল্প",
+            "en": "Our Story"
+          },
+          "subtitle": {
+            "bn": "একটি নাম, একটি ভাবনা",
+            "en": "One name, one idea"
+          },
+          "body": {
+            "bn": "‘দুনিয়ার যত কাণ্ড, সব একখানে’ — এই লাইনটিই সব শুরু।",
+            "en": "It all started with one line: the world's happenings, all in one place."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "inspiration",
+          "type": "richText",
+          "title": {
+            "bn": "অনুপ্রেরণা",
+            "en": "The inspiration"
+          },
+          "paragraphs": [
+            {
+              "bn": "প্রতিদিন আমাদের সামনে দুনিয়া খুলে যায় — অদ্ভুত স্থাপনা, অবিশ্বাস্য প্রাণী, পুরোনো রহস্য, নতুন আবিষ্কার। কিন্তু এই গল্পগুলো ছড়িয়ে থাকে, অথবা শুধু এক ভাষায় থাকে। আমরা ভেবেছিলাম — এমন একটা জায়গা হলে কেমন হয়, যেখানে এই সব কাণ্ড সুন্দরভাবে গুছিয়ে থাকবে, দুই ভাষাতেই, মজা করে পড়ার মতো করে — পড়া হবে আনন্দ, ক্লান্তি নয়।",
+              "en": "Every day the world opens up in front of us — strange buildings, unbelievable creatures, old mysteries, new discoveries. But those stories are scattered, or locked in a single language. We imagined one place where all those happenings live beautifully organised, in both languages, told with delight — so reading feels like joy, not exhaustion."
+            }
+          ]
+        },
+        {
+          "id": "timeline",
+          "type": "timeline",
+          "enabled": true,
+          "title": {
+            "bn": "যাত্রার অধ্যায়গুলো",
+            "en": "Chapters of the journey"
+          },
+          "subtitle": {
+            "bn": "নির্দিষ্ট তারিখ নয় — ব্র্যান্ডের ভাবনার ধারাটিই এখানে খুলে বলা হলো",
+            "en": "No invented dates — this is the flow of the brand's idea, told openly"
+          },
+          "timelineItems": [
+            {
+              "id": "c1",
+              "icon": "bi bi-lightbulb",
+              "label": {
+                "bn": "অধ্যায় ০১",
+                "en": "Chapter 01"
+              },
+              "title": {
+                "bn": "ভাবনাটি",
+                "en": "The idea"
+              },
+              "description": {
+                "bn": "একটি সাধারণ পর্যবেক্ষণ থেকে শুরু: দুনিয়ার আশ্চর্য গল্পগুলো কেন ছড়িয়ে-ছিটে হয়? সব একখানে গুছিয়ে দেওয়া গেলে না?",
+                "en": "It began with a simple observation: why are the world's wonders scattered everywhere? What if they were gathered in one place?"
+              }
+            },
+            {
+              "id": "c2",
+              "icon": "bi bi-book",
+              "label": {
+                "bn": "অধ্যায় ০২",
+                "en": "Chapter 02"
+              },
+              "title": {
+                "bn": "নামের জন্ম",
+                "en": "Naming the idea"
+              },
+              "description": {
+                "bn": "‘কাণ্ড’-এর সাথে ‘-লজি’ — দুনিয়ার কাণ্ডগুলোর এক গোছানো অধ্যয়ন। KANDOLOGY নামটিতে বাংলা রসিকতা আর ইংরেজি অধ্যয়নের ভাব — দুটোই এসে গেল।",
+                "en": "“Kando” met “-ology” — a tidy study of the world's happenings. The name KANDOLOGY carries both Bangla humour and the spirit of study."
+              }
+            },
+            {
+              "id": "c3",
+              "icon": "bi bi-brush",
+              "label": {
+                "bn": "অধ্যায় ০৩",
+                "en": "Chapter 03"
+              },
+              "title": {
+                "bn": "ব্র্যান্ড গড়ে তোলা",
+                "en": "Building the brand"
+              },
+              "description": {
+                "bn": "লোগো, রং, টাইপোগ্রাফি, ট্যাগলাইন — প্রতিটি উপাদান একই প্রতিশ্রুতি দেয়: কৌতূহলী থাকুন, আনন্দে শেখুন। এই ওয়েবসাইটই সেই প্রতিশ্রুতির ঘর।",
+                "en": "Logo, colours, typography, tagline — every element carries one promise: stay curious, learn with delight. This website is that promise's home."
+              }
+            },
+            {
+              "id": "c4",
+              "icon": "bi bi-signpost-2",
+              "label": {
+                "bn": "অধ্যায় ০৪",
+                "en": "Chapter 04"
+              },
+              "title": {
+                "bn": "সামনের পথ",
+                "en": "The road ahead"
+              },
+              "description": {
+                "bn": "এটি শুরুই মাত্র। বিষয় বাড়বে, ভাষা সমৃদ্ধ হবে, কমিউনিটি বড় হবে — পাঠকের সাথে একসাথে। আগামী অধ্যায়গুলো লিখবে আমরা আর আপনারা, একসাথে।",
+                "en": "This is just the beginning. More themes, richer language, a growing community — together with our readers. The next chapters will be written by us and you, together."
+              }
+            }
+          ]
+        },
+        {
+          "id": "future",
+          "type": "richText",
+          "title": {
+            "bn": "ভবিষ্যৎ দিকনির্দেশনা",
+            "en": "Future direction"
+          },
+          "paragraphs": [
+            {
+              "bn": "আমরা ইতিহাস বানাতে চাই না — আমরা চাই পাঠক প্রতিদিন একটু কম বিভ্রান্ত হয়ে, একটু বেশি আনন্দ নিয়ে ঘরে ফিরুক। ব্র্যান্ডের ভবিষ্যৎ পরিকল্পনা সরল: ধারাবাহিক মান, পাঠকের চাহিদা অনুযায়ী নতুন থিম, আর কমিউনিটির সাথে একসাথে বেড়ে ওঠা।",
+              "en": "We are not here to make history — we want readers to end the day a little less confused and a little more delighted. The plan is simple: consistent quality, new themes shaped by reader demand, and growth together with the community."
+            }
+          ]
+        },
+        {
+          "id": "story-quote",
+          "type": "quote",
+          "enabled": true,
+          "body": {
+            "bn": "আমরা ইতিহাস লিখতে চাই না — আমরা চাই কৌতূহলের ঝর্ণা প্রতিদিন প্রবাহিত হোক।",
+            "en": "We are not here to write history — we want the spring of curiosity to flow every day."
+          },
+          "cta": {
+            "label": {
+              "bn": "আমাদের উদ্দেশ্য দেখুন",
+              "en": "See our purpose"
+            },
+            "href": "/purpose"
+          }
+        }
+      ]
+    },
+    "purpose": {
+      "title": {
+        "bn": "আমাদের উদ্দেশ্য",
+        "en": "Our Purpose"
+      },
+      "subtitle": {
+        "bn": "কাণ্ডোলজি কেন আছে?",
+        "en": "Why does KANDOLOGY exist?"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজির অস্তিত্বের কারণ — কৌতূহল, আবিষ্কার, জ্ঞান, বিনোদন ও পাঠক-যোগাযোগের প্রতিশ্রুতি।",
+        "en": "The reason KANDOLOGY exists — our commitment to curiosity, discovery, knowledge, entertainment and audience engagement."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের উদ্দেশ্য",
+            "en": "Our Purpose"
+          },
+          "subtitle": {
+            "bn": "কাণ্ডোলজি কেন আছে?",
+            "en": "Why does KANDOLOGY exist?"
+          },
+          "body": {
+            "bn": "কৌতূহল দিয়ে শুরু, আবিষ্কার দিয়ে এগোয়, আনন্দ দিয়ে শেষ হয়।",
+            "en": "It starts with curiosity, moves with discovery, and ends with delight."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "why-exist",
+          "type": "richText",
+          "title": {
+            "bn": "কেন আমরা আছি",
+            "en": "Why we exist"
+          },
+          "paragraphs": [
+            {
+              "bn": "ইন্টারনেটে তথ্যের কোনো অভাব নেই — অভাব আছে গোছানো, সৎ, আনন্দদায়ক উপস্থাপনার। কাণ্ডোলজির উদ্দেশ্য সেই শূন্যতা পূরণ করা: দুনিয়ার কাণ্ডগুলোকে এমনভাবে বলা, যেভাবে মানুষ পড়তে ভালোবাসে — সহজ ভাষায়, প্রেক্ষাপটসহ, দুই ভাষায়।",
+              "en": "The internet has no shortage of information — it has a shortage of tidy, honest, delightful presentation. KANDOLOGY exists to fill exactly that gap: to tell the world's happenings the way people love to read — plain language, real context, two languages."
+            }
+          ]
+        },
+        {
+          "id": "commitments",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "আমাদের প্রতিশ্রুতি",
+            "en": "Our commitments"
+          },
+          "items": [
+            {
+              "id": "c1",
+              "icon": "bi bi-search-heart",
+              "title": {
+                "bn": "কৌতূহল",
+                "en": "Curiosity"
+              },
+              "description": {
+                "bn": "অদ্ভুত বিষয়কে প্রশ্ন করে দেখা — শুধু চোখে দেখে থামা নয়।",
+                "en": "We question the odd, instead of just glancing past it."
+              }
+            },
+            {
+              "id": "c2",
+              "icon": "bi bi-compass",
+              "title": {
+                "bn": "আবিষ্কার",
+                "en": "Discovery"
+              },
+              "description": {
+                "bn": "নতুন কোণ, নতুন প্রেক্ষাপট — চেনা বিষয়কেও নতুন করে দেখা।",
+                "en": "New angles and context make familiar topics fresh."
+              }
+            },
+            {
+              "id": "c3",
+              "icon": "bi bi-book-half",
+              "title": {
+                "bn": "জ্ঞান ও বিনোদন",
+                "en": "Knowledge & fun"
+              },
+              "description": {
+                "bn": "শেখা আর মজা একসাথে — কোনোটা ছাড়া অন্যটা নয়।",
+                "en": "Learning and fun together — never one without the other."
+              }
+            },
+            {
+              "id": "c4",
+              "icon": "bi bi-chat-heart",
+              "title": {
+                "bn": "অর্থবহ যোগাযোগ",
+                "en": "Meaningful engagement"
+              },
+              "description": {
+                "bn": "পাঠকের প্রশ্ন, প্রস্তাব ও মত — সবই গুরুত্ব পায়।",
+                "en": "Reader questions, suggestions and opinions all matter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "promise",
+          "type": "richText",
+          "title": {
+            "bn": "পাঠকের প্রতি অঙ্গীকার",
+            "en": "Our promise to visitors"
+          },
+          "paragraphs": [
+            {
+              "bn": "আমরা অঙ্গীকার করি: অতিরঞ্জিত শিরোনাম নয়, ভুয়া দাবি নয়, পাঠকের সময় নষ্ট করে এমন কনটেন্ট নয়। আর যেদিন ভুল করব — খোলাখুলি স্বীকার করে ঠিক করব।",
+              "en": "We promise: no exaggerated headlines, no fabricated claims, no time-wasting content. And on the day we get something wrong, we will say so openly and fix it."
+            }
+          ]
+        },
+        {
+          "id": "purpose-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "এই যাত্রায় সাথে হোন",
+            "en": "Join the journey"
+          },
+          "body": {
+            "bn": "কমিউনিটি পেজে জানুন কীভাবে প্রশ্ন করবেন, প্রস্তাব দেবেন বা সাথে যুক্ত থাকবেন।",
+            "en": "The community page explains how to ask, suggest and stay connected."
+          },
+          "cta": {
+            "label": {
+              "bn": "কমিউনিটিতে যুক্ত হোন",
+              "en": "Join the community"
+            },
+            "href": "/community"
+          }
+        }
+      ]
+    },
+    "mission": {
+      "title": {
+        "bn": "আমাদের মিশন",
+        "en": "Our Mission"
+      },
+      "subtitle": {
+        "bn": "আমরা কী করতে চাই এবং কীভাবে",
+        "en": "What we aim to do, and how"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজির মিশন — কনটেন্ট প্রস্তুতির পদ্ধতি, অভিজ্ঞতা আর পাঠক-সম্পৃক্ততার প্রতিশ্রুতি।",
+        "en": "KANDOLOGY's mission — our approach to content, the experience we create and our promise of audience engagement."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের মিশন",
+            "en": "Our Mission"
+          },
+          "subtitle": {
+            "bn": "আমরা কী করতে চাই এবং কীভাবে",
+            "en": "What we aim to do, and how"
+          },
+          "body": {
+            "bn": "সংক্ষিপ্ত, পরিষ্কার এবং প্রয়োগযোগ্য প্রতিশ্রুতি।",
+            "en": "Short, clear and actionable commitments."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "mission-statement",
+          "type": "richText",
+          "enabled": true,
+          "title": {
+            "bn": "মিশন বিবৃতি",
+            "en": "Mission statement"
+          },
+          "paragraphs": [
+            {
+              "bn": "দুনিয়ার আশ্চর্যজনক বিষয়গুলোকে এমনভাবে গুছিয়ে তুলে ধরা, যেভাবে মানুষ শেখতে আর উপভোগ করতে ভালোবাসে — সহজ বাংলা ও ইংরেজিতে, সমান মানের সাথে।",
+              "en": "To present the world's astonishing happenings the way people love to learn and enjoy — in simple Bangla and English of equal quality."
+            },
+            {
+              "bn": "প্রতিটি বিষয়ের সাথে থাকবে প্রেক্ষাপট: এটা কী, কেন গুরুত্বপূর্ণ, আর কীভাবে এটা আমাদের ভাবনাকে সমৃদ্ধ করে।",
+              "en": "Every topic comes with its context: what it is, why it matters, and how it enriches the way we think."
+            }
+          ]
+        },
+        {
+          "id": "approach",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "আমরা কীভাবে এগোই",
+            "en": "How we approach content"
+          },
+          "items": [
+            {
+              "id": "a1",
+              "icon": "bi bi-funnel",
+              "title": {
+                "bn": "বিষয় বাছাই",
+                "en": "Choosing topics"
+              },
+              "description": {
+                "bn": "কৌতূহল আর মান — দুটোই থাকলে তবেই বিষয় এগোয়।",
+                "en": "Curiosity plus quality — a topic moves forward only when it has both."
+              }
+            },
+            {
+              "id": "a2",
+              "icon": "bi bi-pencil-square",
+              "title": {
+                "bn": "সহজ ভাষা",
+                "en": "Plain language"
+              },
+              "description": {
+                "bn": "জটিল বিষয়ও বোঝার মতো করে লেখা।",
+                "en": "Even complex topics written to be understood."
+              }
+            },
+            {
+              "id": "a3",
+              "icon": "bi bi-eye",
+              "title": {
+                "bn": "প্রেক্ষাপট",
+                "en": "Context"
+              },
+              "description": {
+                "bn": "কেন-এর উত্তর ছাড়া গল্প অসম্পূর্ণ।",
+                "en": "A story without the why is incomplete."
+              }
+            },
+            {
+              "id": "a4",
+              "icon": "bi bi-layers",
+              "title": {
+                "bn": "নিয়মিত হালনাগাদ",
+                "en": "Fresh updates"
+              },
+              "description": {
+                "bn": "কনটেন্ট জীবন্ত — সময় সময় সমৃদ্ধ হয়।",
+                "en": "Content stays alive and grows over time."
+              }
+            }
+          ]
+        },
+        {
+          "id": "experience",
+          "type": "richText",
+          "title": {
+            "bn": "যে অভিজ্ঞতা তৈরি করতে চাই",
+            "en": "The experience we want to create"
+          },
+          "paragraphs": [
+            {
+              "bn": "পাঠক যেন বোঝেন — এই ওয়েবসাইটে এসে কোথাও হারিয়ে যেতে হবে না; পেজগুলো পরিষ্কার, ধারাবাহিক আর সুন্দর। পড়া শেষে মনে হবে — আজ একটা নতুন জিনিস শেখলাম, আর মজাও পেলাম।",
+              "en": "Visitors should never feel lost — pages stay clear, consistent and beautiful. After reading, the feeling is simple: “I learned something new today — and I enjoyed it.”"
+            }
+          ]
+        },
+        {
+          "id": "mission-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "পরের ধাপ: ভিশন",
+            "en": "Next: our vision"
+          },
+          "body": {
+            "bn": "মিশন বলে আমরা আজ কী করি; ভিশন বলে আমরা কোথায় পৌঁছাতে চাই।",
+            "en": "Mission says what we do today; vision says where we are heading."
+          },
+          "cta": {
+            "label": {
+              "bn": "ভিশন পড়ুন",
+              "en": "Read our vision"
+            },
+            "href": "/vision"
+          }
+        }
+      ]
+    },
+    "vision": {
+      "title": {
+        "bn": "আমাদের ভিশন",
+        "en": "Our Vision"
+      },
+      "subtitle": {
+        "bn": "দীর্ঘমেয়াদি স্বপ্ন, বাস্তব দিকনির্দেশনা",
+        "en": "Long-term aspirations, honest direction"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজির দীর্ঘমেয়াদি উচ্চাভিলাষ — ব্র্যান্ড বিকাশ, কমিউনিটি বৃদ্ধি ও সৃজনশীল-তথ্যপূর্ণ ডিজিটাল অভিজ্ঞতা।",
+        "en": "KANDOLOGY's long-term aspirations — brand development, community growth and creative, informative digital experiences."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের ভিশন",
+            "en": "Our Vision"
+          },
+          "subtitle": {
+            "bn": "দীর্ঘমেয়াদি স্বপ্ন, বাস্তব দিকনির্দেশনা",
+            "en": "Long-term aspirations, honest direction"
+          },
+          "body": {
+            "bn": "সংখ্যা দিয়ে নয় — গুণ দিয়ে স্বপ্ন দেখি।",
+            "en": "We dream in quality, not in invented numbers."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "vision-statement",
+          "type": "richText",
+          "enabled": true,
+          "title": {
+            "bn": "ভিশন বিবৃতি",
+            "en": "Vision statement"
+          },
+          "paragraphs": [
+            {
+              "bn": "বাংলাভাষী পাঠকের জন্য সবচেয়ে আনন্দদায়ক আর বিশ্বস্ত ডিজিটাল কনটেন্ট-অভিজ্ঞতার একটি ব্র্যান্ড হয়ে ওঠা — যেখানে কৌতূহল, সৃজনশীলতা আর জবাবদিহি একসাথে চলে।",
+              "en": "To become a brand people trust for the most delightful digital content experience in Bangla — where curiosity, creativity and accountability move together."
+            }
+          ]
+        },
+        {
+          "id": "aspirations",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "দীর্ঘমেয়াদি উচ্চাভিলাষ",
+            "en": "Long-term aspirations"
+          },
+          "items": [
+            {
+              "id": "v1",
+              "icon": "bi bi-graph-up-arrow",
+              "title": {
+                "bn": "ব্র্যান্ড বিকাশ",
+                "en": "Brand development"
+              },
+              "description": {
+                "bn": "ধারাবাহিক মান ও স্বতন্ত্র ডিজাইন-ভাষার মাধ্যমে ব্র্যান্ডের পরিচয় সুপ্রতিষ্ঠিত করা।",
+                "en": "Establish the brand identity through consistent quality and a distinctive design language."
+              }
+            },
+            {
+              "id": "v2",
+              "icon": "bi bi-people",
+              "title": {
+                "bn": "কমিউনিটি বৃদ্ধি",
+                "en": "Community growth"
+              },
+              "description": {
+                "bn": "প্রশ্ন-উত্তর, প্রস্তাব আর অংশগ্রহণের অভ্যাসটাকে সবচেয়ে বড় সম্পদ বানানো।",
+                "en": "Make questions, suggestions and participation the brand's greatest asset."
+              }
+            },
+            {
+              "id": "v3",
+              "icon": "bi bi-easel2",
+              "title": {
+                "bn": "সৃজনশীল অভিজ্ঞতা",
+                "en": "Creative experiences"
+              },
+              "description": {
+                "bn": "পড়াকে শুধু পড়ায় সীমাবদ্ধ না রেখে সাজানো, চিন্তা-উদ্রেককারী এক অভিজ্ঞতায় পরিণত করা।",
+                "en": "Turn reading into a designed, thought-provoking experience."
+              }
+            },
+            {
+              "id": "v4",
+              "icon": "bi bi-info-circle",
+              "title": {
+                "bn": "তথ্যপূর্ণ ও দায়িত্বশীল",
+                "en": "Informative & responsible"
+              },
+              "description": {
+                "bn": "বিনোদনের সাথে সবসময় সত্যিকারের মান রাখা।",
+                "en": "Keep real quality alive alongside the fun."
+              }
+            }
+          ]
+        },
+        {
+          "id": "honesty",
+          "type": "richText",
+          "title": {
+            "bn": "একটি খোলাখুলি কথা",
+            "en": "An honest note"
+          },
+          "paragraphs": [
+            {
+              "bn": "আমরা কোনো মিথ্যা পরিসংখ্যান বা অপ্রাপ্ত সাফল্যের দাবি করি না — ব্র্যান্ড যেমন এগোবে, এই পেজগুলোও তেমন আপডেট হবে। ভিশন বড়, কিন্তু পদক্ষেপগুলো ছোট ছোট, ধারাবাহিক আর পাঠকের সাথে।",
+              "en": "We make no fabricated statistics or claims of unearned success — as the brand grows, these pages will be updated with it. The vision is big; the steps are small, consistent and taken together with our readers."
+            }
+          ]
+        },
+        {
+          "id": "vision-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "ভিশনকে মূল্যবোধ দিয়ে চালিত করা হয়",
+            "en": "Our vision is powered by values"
+          },
+          "body": {
+            "bn": "আটটি মূল্যবোধ — কৌতূহল থেকে দায়িত্ব — প্রতিদিনের কাজকে এগিয়ে নেয়।",
+            "en": "Eight values — from curiosity to responsibility — drive the daily work."
+          },
+          "cta": {
+            "label": {
+              "bn": "মূল্যবোধ দেখুন",
+              "en": "See our values"
+            },
+            "href": "/values"
+          }
+        }
+      ]
+    },
+    "categories": {
+      "title": {
+        "bn": "আমরা যা কভার করি",
+        "en": "What We Cover"
+      },
+      "subtitle": {
+        "bn": "কনটেন্ট-থিমগুলো, এক প্ল্যাটফর্মে",
+        "en": "The content themes, one platform"
+      },
+      "description": {
+        "bn": "অদ্ভুত ও অবাক করা বিষয় থেকে নতুন ধারণা — কাণ্ডোলজির কনটেন্ট-থিমগুলো এক নজরে। এই পেজ শুধু থিমগুলোর পরিচিতি; নিয়মিত লেখা ও সংবাদ তাদের নিজস্ব বিভাগে দেখা যায়।",
+        "en": "From odd wonders to new ideas — KANDOLOGY's content themes at a glance. This page introduces our themes; articles and news live in their own dedicated sections."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমরা যা কভার করি",
+            "en": "What We Cover"
+          },
+          "subtitle": {
+            "bn": "কনটেন্ট-থিমগুলো, এক প্ল্যাটফর্মে",
+            "en": "The content themes, one platform"
+          },
+          "body": {
+            "bn": "প্রতিটি থিম কাণ্ডোলজির প্রাণবন্ত বিষয়-জগতের একটি রঙ — সব মিলে পূর্ণ ছবি।",
+            "en": "Each theme is one colour of KANDOLOGY's lively world — together they form the full picture."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "category-grid",
+          "type": "categories",
+          "enabled": true,
+          "title": {
+            "bn": "সব থিম",
+            "en": "All themes"
+          }
+        },
+        {
+          "id": "note",
+          "type": "richText",
+          "title": {
+            "bn": "একটি পরিষ্কার ব্যাখ্যা",
+            "en": "A clear note"
+          },
+          "paragraphs": [
+            {
+              "bn": "এই পেজটি কাণ্ডোলজির কনটেন্ট-থিমগুলোর পরিচিতি মাত্র। নিয়মিত লেখা ও সংবাদ দেখা যায় তাদের নিজস্ব বিভাগে; আর এই থিমগুলোকে সময়ে সময়ে বদলানো, নতুন যোগ করা বা সাময়িকভাবে বন্ধ রাখা যায়।",
+              "en": "This page simply introduces KANDOLOGY's content themes. Articles and news appear in their own dedicated sections, and the themes themselves are refreshed, expanded or paused from time to time."
+            }
+          ]
+        },
+        {
+          "id": "categories-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "কোন থিম যোগ হোক?",
+            "en": "Which theme should we add?"
+          },
+          "body": {
+            "bn": "আপনার প্রিয় বিষয়টি বলুন — পাঠকের প্রস্তাবই পরবর্তী থিম ঠিক করে।",
+            "en": "Tell us your favourite subject — reader suggestions shape the next theme."
+          },
+          "cta": {
+            "label": {
+              "bn": "প্রস্তাব পাঠান",
+              "en": "Send a suggestion"
+            },
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "philosophy": {
+      "title": {
+        "bn": "আমাদের দর্শন",
+        "en": "Our Philosophy"
+      },
+      "subtitle": {
+        "bn": "যে ভাবনাগুলো আমাদের চালায়",
+        "en": "The ideas that drive us"
+      },
+      "description": {
+        "bn": "কৌতূহল, প্রশ্ন, আকর্ষণীয় উপস্থাপনা, সৃজনশীল শেখা আর ভিন্ন দৃষ্টিভঙ্গি — কাণ্ডোলজির দর্শন।",
+        "en": "Curiosity, questions, engaging presentation, creative learning and different perspectives — KANDOLOGY's philosophy."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের দর্শন",
+            "en": "Our Philosophy"
+          },
+          "subtitle": {
+            "bn": "যে ভাবনাগুলো আমাদের চালায়",
+            "en": "The ideas that drive us"
+          },
+          "body": {
+            "bn": "দর্শন লেখা থাকার জন্য নয় — প্রয়োগের জন্য।",
+            "en": "A philosophy is not for display — it is for practice."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "principles",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "পাঁচটি মূল নীতি",
+            "en": "Five guiding principles"
+          },
+          "items": [
+            {
+              "id": "ph1",
+              "icon": "bi bi-search-heart",
+              "title": {
+                "bn": "কৌতূহল আবিষ্কারে নিয়ে যায়",
+                "en": "Curiosity leads to discovery"
+              },
+              "description": {
+                "bn": "যেকোনো আশ্চর্যজনক বিষয়ের প্রথম প্রশ্ন করাই আবিষ্কারের শুরু। কৌতূহল ছাড়া গল্প মরে যায়।",
+                "en": "Asking the first question about an astonishing thing is where discovery begins. Without curiosity, stories stay dead."
+              }
+            },
+            {
+              "id": "ph2",
+              "icon": "bi bi-patch-question",
+              "title": {
+                "bn": "প্রশ্নই জ্ঞানের দরজা",
+                "en": "Questions inspire knowledge"
+              },
+              "description": {
+                "bn": "‘কেন?’ ‘কীভাবে?’ — এই দুটি প্রশ্নই সব শেখার ভিত্তি। আমরা পাঠকের প্রশ্নগুলোকে সম্মান করি।",
+                "en": "“Why?” and “How?” are the roots of all learning. We take readers' questions seriously."
+              }
+            },
+            {
+              "id": "ph3",
+              "icon": "bi bi-stars",
+              "title": {
+                "bn": "তথ্য হওয়া উচিত আকর্ষণীয়",
+                "en": "Information should be engaging"
+              },
+              "description": {
+                "bn": "ভালো তথ্য খারাপভাবে বললে শোনা যায় না। উপস্থাপনা যত সুন্দর, শেখা তত সহজ।",
+                "en": "Great facts told badly go unheard. The better the presentation, the easier the learning."
+              }
+            },
+            {
+              "id": "ph4",
+              "icon": "bi bi-palette",
+              "title": {
+                "bn": "সৃজনশীলতায় শেখা আনন্দ হয়",
+                "en": "Creativity makes learning enjoyable"
+              },
+              "description": {
+                "bn": "রং, রূপ, ছন্দ আর ভাষার খেলা — এগুলোই শেখাকে ব্যায়াম থেকে খেলা বানায়।",
+                "en": "Colour, form, rhythm and language — these turn learning from exercise into play."
+              }
+            },
+            {
+              "id": "ph5",
+              "icon": "bi bi-eye",
+              "title": {
+                "bn": "ভিন্ন দৃষ্টিভঙ্গি গুরুত্বপূর্ণ",
+                "en": "Different perspectives matter"
+              },
+              "description": {
+                "bn": "একই ঘটনার দুই কোণ থেকে দেখলে দুটো গল্প শেখা যায়। আমরা ভিন্ন মতকে ভয় পাই না।",
+                "en": "One event, two angles — two lessons. We are not afraid of different opinions."
+              }
+            }
+          ]
+        },
+        {
+          "id": "philosophy-quote",
+          "type": "quote",
+          "enabled": true,
+          "body": {
+            "bn": "প্রতিটি প্রশ্ন একটি দরজা — আমরা শুধু নক করতে শেখছি।",
+            "en": "Every question is a door — we are simply learning to knock."
+          }
+        }
+      ]
+    },
+    "values": {
+      "title": {
+        "bn": "আমাদের মূল্যবোধ",
+        "en": "Our Values"
+      },
+      "subtitle": {
+        "bn": "আটটি মূলনীতি যা আমাদের চালায়",
+        "en": "Eight principles we work by"
+      },
+      "description": {
+        "bn": "কৌতূহল, সৃজনশীলতা, খাঁটিত্ব, সম্মান, শেখা, খোলামেলা, কমিউনিটি আর দায়িত্ব — কাণ্ডোলজির মূল্যবোধ।",
+        "en": "Curiosity, creativity, authenticity, respect, learning, openness, community and responsibility — the values of KANDOLOGY."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "আমাদের মূল্যবোধ",
+            "en": "Our Values"
+          },
+          "subtitle": {
+            "bn": "আটটি মূলনীতি যা আমাদের চালায়",
+            "en": "Eight principles we work by"
+          },
+          "body": {
+            "bn": "মূল্যবোধ শব্দের সাজসজ্জা নয় — প্রতিদিনের কাজের মাপকাঠি।",
+            "en": "Values are not decoration — they are the daily yardstick."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "values-grid",
+          "type": "values",
+          "enabled": true,
+          "title": {
+            "bn": "আটটি মূল্যবোধ",
+            "en": "Eight values"
+          },
+          "items": [
+            {
+              "id": "v1",
+              "icon": "bi bi-search-heart",
+              "title": {
+                "bn": "কৌতূহল",
+                "en": "Curiosity"
+              },
+              "description": {
+                "bn": "যেকোনো বিষয়ের প্রথম প্রশ্ন হয় — ‘আসলে কী ঘটল?’ কৌতূহল ছাড়া ব্যাখ্যা হয় না, আবিষ্কারও হয় না।",
+                "en": "The first question about anything is “what actually happened?” Without curiosity there is no explanation — and no discovery."
+              }
+            },
+            {
+              "id": "v2",
+              "icon": "bi bi-brush",
+              "title": {
+                "bn": "সৃজনশীলতা",
+                "en": "Creativity"
+              },
+              "description": {
+                "bn": "একই গল্পও পড়তে আনন্দদায়ক হতে পারে। লেখা আর ডিজাইন — দুটোতেই সৃজনশীলতা আমাদের অর্ধেক কাজ।",
+                "en": "The same story should be a pleasure to read. Creativity in both writing and design is half our work."
+              }
+            },
+            {
+              "id": "v3",
+              "icon": "bi bi-award",
+              "title": {
+                "bn": "খাঁটিত্ব",
+                "en": "Authenticity"
+              },
+              "description": {
+                "bn": "আমরা যা আছি, তা-ই বলি। অতিরঞ্জন, ভুয়া দাবি বা অনুলিপি নয় — খাঁটি কণ্ঠস্বর।",
+                "en": "We say what we are. No exaggeration, no fabricated claims, no copying — an authentic voice."
+              }
+            },
+            {
+              "id": "v4",
+              "icon": "bi bi-hand-thumbs-up",
+              "title": {
+                "bn": "সম্মান",
+                "en": "Respect"
+              },
+              "description": {
+                "bn": "পাঠকের সময়, বিষয়ের গুরুত্ব আর ভিন্ন মতের প্রতি সম্মান — তিনটাই লেখার শুরুতেই স্থান পায়।",
+                "en": "Respect for the reader's time, the weight of each topic and different opinions — all three shape our writing from the start."
+              }
+            },
+            {
+              "id": "v5",
+              "icon": "bi bi-mortarboard",
+              "title": {
+                "bn": "শেখা",
+                "en": "Learning"
+              },
+              "description": {
+                "bn": "আমরাও প্রতিদিন শেখছি। নতুন তথ্য এলে হালনাগাদ করা দুর্বলতা নয় — মানসম্মত আচরণ।",
+                "en": "We learn every day too. Updating when new facts arrive is not weakness — it is good practice."
+              }
+            },
+            {
+              "id": "v6",
+              "icon": "bi bi-door-open",
+              "title": {
+                "bn": "খোলামেলা",
+                "en": "Openness"
+              },
+              "description": {
+                "bn": "নতুন ধারণা, ভিন্ন প্রশ্ন আর অপ্রত্যাশিত কোণ — এগুলোর দরজা সবসময় খোলা রাখি।",
+                "en": "New ideas, unusual questions and unexpected angles — we keep that door open at all times."
+              }
+            },
+            {
+              "id": "v7",
+              "icon": "bi bi-people",
+              "title": {
+                "bn": "কমিউনিটি",
+                "en": "Community"
+              },
+              "description": {
+                "bn": "পাঠকের প্রশ্ন, সংশোধন আর প্রস্তাব আমাদের উন্নত করে — কমিউনিটিই ব্র্যান্ডের প্রাণ।",
+                "en": "Reader questions, corrections and suggestions make us better — the community is the brand's heartbeat."
+              }
+            },
+            {
+              "id": "v8",
+              "icon": "bi bi-shield-check",
+              "title": {
+                "bn": "দায়িত্ব",
+                "en": "Responsibility"
+              },
+              "description": {
+                "bn": "শব্দের প্রভাব আছে — বিশেষত অজানা বিষয়ে। তাই প্রতিটি লেখা দায়িত্বের হিসাবে প্রস্তুত হয়।",
+                "en": "Words have impact — especially on unknown topics. Every piece is prepared with responsibility."
+              }
+            }
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "richText",
+          "title": {
+            "bn": "মূল্যবোধ প্রয়োগের নিয়ম",
+            "en": "How values become practice"
+          },
+          "paragraphs": [
+            {
+              "bn": "প্রতিটি পেজ, প্রতিটি বাক্য আর প্রতিটি ডিজাইন-সিদ্ধান্তে আমরা নিজেদেরকে এই আটটি মাপকাঠিতে মাপি। কোনোটা পূরণ না হলে সেটি প্রকাশ হয় না — মান সেখানে বন্ধু, বাধা নয়।",
+              "en": "Every page, sentence and design decision is measured against these eight standards. When something falls short, it does not ship — quality is a friend here, not an obstacle."
+            }
+          ]
+        }
+      ]
+    },
+    "community": {
+      "title": {
+        "bn": "কমিউনিটি",
+        "en": "Community"
+      },
+      "subtitle": {
+        "bn": "পাঠকেরাই কাণ্ডোলজির শক্তি",
+        "en": "Readers are KANDOLOGY's strength"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজি পাঠক-কমিউনিটির মূল্যবোধ, অংশগ্রহণের পথ আর যোগাযোগের উপায়।",
+        "en": "The values of the KANDOLOGY community, ways to participate and how to connect."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "কমিউনিটি",
+            "en": "Community"
+          },
+          "subtitle": {
+            "bn": "পাঠকেরাই কাণ্ডোলজির শক্তি",
+            "en": "Readers are KANDOLOGY's strength"
+          },
+          "body": {
+            "bn": "প্রশ্ন, প্রস্তাব আর মতামত — তিনটাই স্বাগত।",
+            "en": "Questions, suggestions and opinions — all three are welcome."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "intro",
+          "type": "richText",
+          "title": {
+            "bn": "কমিউনিটি মানে কী?",
+            "en": "What does community mean?"
+          },
+          "paragraphs": [
+            {
+              "bn": "কাণ্ডোলজির কমিউনিটি বলতে বোঝায় সেই সব পাঠক, যারা শুধু পড়ে না — প্রশ্ন করে, ভুল ধরিয়ে দেয়, নতুন বিষয় প্রস্তাব করে, আর সোশ্যাল মিডিয়ায় সাথে থাকে। এই আদান-প্রদানই ব্র্যান্ডকে জীবন্ত রাখে।",
+              "en": "The KANDOLOGY community means readers who do more than read — they ask questions, point out mistakes, propose new topics and stay connected on social media. This exchange is what keeps the brand alive."
+            }
+          ]
+        },
+        {
+          "id": "participation",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "কীভাবে অংশ নিতে পারেন",
+            "en": "How you can take part"
+          },
+          "items": [
+            {
+              "id": "pt1",
+              "icon": "bi bi-chat-square-question",
+              "title": {
+                "bn": "প্রশ্ন করুন",
+                "en": "Ask questions"
+              },
+              "description": {
+                "bn": "যে বিষয়ে প্রেক্ষাপট দরকার — লিখে পাঠান।",
+                "en": "Send us topics that need context."
+              }
+            },
+            {
+              "id": "pt2",
+              "icon": "bi bi-lightbulb",
+              "title": {
+                "bn": "বিষয় প্রস্তাব করুন",
+                "en": "Suggest topics"
+              },
+              "description": {
+                "bn": "পাঠকের প্রস্তাবই পরবর্তী থিম ঠিক করে।",
+                "en": "Reader suggestions shape the next theme."
+              }
+            },
+            {
+              "id": "pt3",
+              "icon": "bi bi-share",
+              "title": {
+                "bn": "শেয়ার করুন",
+                "en": "Share"
+              },
+              "description": {
+                "bn": "পছন্দের পেজ বন্ধুদের সাথে ভাগ করুন।",
+                "en": "Share pages you enjoyed with friends."
+              }
+            },
+            {
+              "id": "pt4",
+              "icon": "bi bi-hand-thumbs-up",
+              "title": {
+                "bn": "মতামত দিন",
+                "en": "Give feedback"
+              },
+              "description": {
+                "bn": "কী ভালো লাগল, কী বদলানো দরকার — খোলাখুলি বলুন।",
+                "en": "Tell us openly what works and what could be better."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guidelines",
+          "type": "richText",
+          "title": {
+            "bn": "কমিউনিটি নির্দেশিকা",
+            "en": "Community guidelines"
+          },
+          "paragraphs": [
+            {
+              "bn": "আমরা চাই বিনম্র বিতর্ক, যাচাই করা দাবি আর পরস্পরের প্রতি সম্মান। আক্রমণাত্মক ভাষা, বিভ্রান্তিকর দাবি বা অসম্মানজনক আচরণ কমিউনিটির মূল্যবোধের বাইরে। ভুল ধরিয়ে দেওয়া আক্রমণ নয় — এটা কমিউনিটির সেবা।",
+              "en": "We value humble debate, verified claims and mutual respect. Aggressive language, misleading claims or disrespect fall outside the community's values. Pointing out a mistake is not an attack — it is a service to the community."
+            }
+          ]
+        },
+        {
+          "id": "community-social",
+          "type": "social",
+          "enabled": true,
+          "title": {
+            "bn": "সোশ্যাল মিডিয়ায় যুক্ত হোন",
+            "en": "Connect on social media"
+          }
+        },
+        {
+          "id": "community-cta",
+          "type": "cta",
+          "enabled": true,
+          "title": {
+            "bn": "সাজেশন আছে?",
+            "en": "Have a suggestion?"
+          },
+          "body": {
+            "bn": "যোগাযোগ পেজে লিখুন — আমরা পড়ি সব বার্তা।",
+            "en": "Write to us on the contact page — we read every message."
+          },
+          "cta": {
+            "label": {
+              "bn": "যোগাযোগ করুন",
+              "en": "Contact us"
+            },
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "faq": {
+      "title": {
+        "bn": "সাধারণ জিজ্ঞাসা",
+        "en": "Frequently Asked Questions"
+      },
+      "subtitle": {
+        "bn": "যা প্রায়ই জিজ্ঞাসা করা হয়",
+        "en": "What readers ask us most"
+      },
+      "description": {
+        "bn": "কাণ্ডোলজি সম্পর্কে সাধারণ প্রশ্ন ও উত্তর — বাংলা ও ইংরেজিতে।",
+        "en": "Common questions about KANDOLOGY — answered in Bangla and English."
+      },
+      "heroImage": null,
+      "sections": [],
+      "items": [
+        {
+          "id": "q1",
+          "category": {
+            "bn": "সাধারণ",
+            "en": "General"
+          },
+          "question": {
+            "bn": "কাণ্ডোলজি কী?",
+            "en": "What is KANDOLOGY?"
+          },
+          "answer": {
+            "bn": "কাণ্ডোলজি একটি সৃজনশীল বাংলাদেশি ডিজিটাল কনটেন্ট ব্র্যান্ড — অদ্ভুত ও অবাক করা বিষয়, বিজ্ঞান, প্রযুক্তি, ইতিহাস, সংস্কৃতি আর মজার তথ্যের সমাহার, বাংলা ও ইংরেজি দুই ভাষায়।",
+            "en": "KANDOLOGY is a creative Bangladeshi digital content brand — a home for odd wonders, science, technology, history, culture and fun facts, in Bangla and English."
+          }
+        },
+        {
+          "id": "q2",
+          "category": {
+            "bn": "সাধারণ",
+            "en": "General"
+          },
+          "question": {
+            "bn": "ওয়েবসাইট ব্যবহারে কি খরচ আছে?",
+            "en": "Does the website cost anything?"
+          },
+          "answer": {
+            "bn": "না। কাণ্ডোলজির সব পেজ সবার জন্য বিনামূল্যে পড়ার জন্য।",
+            "en": "No. All KANDOLOGY pages are free for everyone to read."
+          }
+        },
+        {
+          "id": "q3",
+          "category": {
+            "bn": "ভাষা ও থিম",
+            "en": "Language & theme"
+          },
+          "question": {
+            "bn": "ডিফল্ট ভাষা কোনটি, ইংরেজিতে কীভাবে যাব?",
+            "en": "Which language is default, and how do I switch to English?"
+          },
+          "answer": {
+            "bn": "ডিফল্ট ভাষা বাংলা। হেডারের ভাষা-স্যুইচার থেকে অথবা /en দিয়ে শুরু হওয়া লিংকে ইংরেজি সংস্করণ পাবেন। ভাষা বদলালে আপনার পছন্দ সংরক্ষিত হয়।",
+            "en": "Bangla is the default. Use the language switcher in the header or links starting with /en. Your preference is remembered after switching."
+          }
+        },
+        {
+          "id": "q4",
+          "category": {
+            "bn": "ভাষা ও থিম",
+            "en": "Language & theme"
+          },
+          "question": {
+            "bn": "ওয়েবসাইটে লাইট ও ডার্ক থিম আছে?",
+            "en": "Is there a light and dark theme?"
+          },
+          "answer": {
+            "bn": "হ্যাঁ। প্রথম ভিজিটে সাইট ডার্ক মোডেই খোলে — ডিভাইসের সিস্টেম থিম সেই ডিফল্টকে বদলাতে পারে না। হেডারের থিম-টগল দিয়ে ডার্ক ও লাইট মোড যখন খুশি বদলাতে পারবেন; সমর্থন থাকলে আপনার বাছাই ব্রাউজারে সংরক্ষিত হয়, পরের ভিজিটে সেটাই চালু হয়।",
+            "en": "Yes. Dark Mode is the default for first-time visitors — your device's system theme does not override it. Use the theme toggle in the header to switch between Dark and Light any time; when supported, your saved choice is remembered in your browser and restored on your next visit."
+          }
+        },
+        {
+          "id": "q5",
+          "category": {
+            "bn": "যোগাযোগ",
+            "en": "Contact"
+          },
+          "question": {
+            "bn": "নতুন কোনো বিষয় প্রস্তাব করতে চাইলে কীভাবে জানাব?",
+            "en": "How can I suggest a topic?"
+          },
+          "answer": {
+            "bn": "যোগাযোগ পেজের ফর্ম বা ইমেইলে বিষয়টি লিখুন — পাঠকের প্রস্তাবই পরবর্তী থিম ঠিক করে।",
+            "en": "Use the contact form or email — reader suggestions shape the next theme."
+          }
+        },
+        {
+          "id": "q6",
+          "category": {
+            "bn": "যোগাযোগ",
+            "en": "Contact"
+          },
+          "question": {
+            "bn": "কাণ্ডোলজির সাথে কীভাবে সহযোগিতা করা যায়?",
+            "en": "How can I collaborate with KANDOLOGY?"
+          },
+          "answer": {
+            "bn": "লেখা, প্রকল্প বা মিডিয়া সহযোগিতার প্রস্তাব যোগাযোগ পেজে পাঠান — আমরা আগ্রহী।",
+            "en": "Send writing, project or media collaboration proposals via the contact page — we are interested."
+          }
+        },
+        {
+          "id": "q7",
+          "category": {
+            "bn": "গোপনীয়তা",
+            "en": "Privacy"
+          },
+          "question": {
+            "bn": "আপনারা কি আমার ব্যক্তিগত তথ্য সংগ্রহ করেন?",
+            "en": "Do you collect my personal data?"
+          },
+          "answer": {
+            "bn": "নিবন্ধন-ব্যবস্থা নেই, তাই পড়ার জন্য কোনো তথ্য নেওয়া হয় না। পপআপ প্রদর্শন-অভ্যাস ও থিম/ভাষা পছন্দ আপনার ব্রাউজারে সংরক্ষিত হয়। বিস্তারিত গোপনীয়তা নীতিতে।",
+            "en": "There is no registration, so reading requires no personal data. Popup preferences and theme/language choices stay in your browser. See the Privacy Policy for details."
+          }
+        },
+        {
+          "id": "q8",
+          "category": {
+            "bn": "গোপনীয়তা",
+            "en": "Privacy"
+          },
+          "question": {
+            "bn": "যে তথ্য আমি যোগাযোগ ফর্মে দিই, তার কী হয়?",
+            "en": "What happens to the information I send via the contact form?"
+          },
+          "answer": {
+            "bn": "ফর্মটি সার্ভারের সাথে যুক্ত না থাকলে তা স্পষ্টভাবে জানিয়ে দেয়; যুক্ত থাকলে নাম, ইমেইল ও বার্তা কেবল উত্তর দেওয়ার কাজে ব্যবহৃত হয়।",
+            "en": "If the form is not yet connected to a backend, it says so clearly; when connected, your name, email and message are used only to reply."
+          }
+        }
+      ]
+    },
+    "contact": {
+      "title": {
+        "bn": "যোগাযোগ",
+        "en": "Contact"
+      },
+      "subtitle": {
+        "bn": "আমরা পড়ি সব বার্তা",
+        "en": "We read every message"
+      },
+      "description": {
+        "bn": "যোগাযোগের বিস্তারিত, বিষয়-প্রস্তাব, সহযোগিতা ও সাধারণ জিজ্ঞাসা।",
+        "en": "Contact details, topic suggestions, collaboration and general inquiries."
+      },
+      "heroImage": null,
+      "sections": [
+        {
+          "id": "page-hero",
+          "type": "hero",
+          "title": {
+            "bn": "যোগাযোগ",
+            "en": "Contact"
+          },
+          "subtitle": {
+            "bn": "আমরা পড়ি সব বার্তা",
+            "en": "We read every message"
+          },
+          "body": {
+            "bn": "প্রশ্ন, প্রস্তাব বা মতামত — যেকোনো কারণে লিখুন।",
+            "en": "Questions, suggestions or feedback — write for any reason."
+          },
+          "image": "https://cdn.jsdelivr.net/gh/mdmubarokhosin/Test@refs/heads/main/KANDOLOGY/Kandology_Cover_Photo_1.jpg"
+        },
+        {
+          "id": "contact-info",
+          "type": "contact",
+          "enabled": true,
+          "title": {
+            "bn": "যোগাযোগের তথ্য ও ফর্ম",
+            "en": "Contact details & form"
+          }
+        },
+        {
+          "id": "contact-form-note",
+          "type": "richText",
+          "enabled": true,
+          "title": {
+            "bn": "ফর্মটি কীভাবে কাজ করে",
+            "en": "How the form works"
+          },
+          "paragraphs": [
+            {
+              "bn": "নিচের ফর্মটি সার্ভারের সাথে যুক্ত থাকলে বার্তা সরাসরি আমাদের কাছে পৌঁছাবে। যুক্ত না থাকলে ফর্ম নিজেই সেটা স্পষ্টভাবে জানিয়ে দেবে — কোনো মিথ্যা ‘পাঠানো হয়েছে’ বার্তা দেখাবে না, বরং সরাসরি ইমেইল করার ঠিকানা দেখিয়ে দেবে।",
+              "en": "When the form below is connected to a backend, your message reaches us directly. If it is not yet connected, the form says so clearly — no fake “sent” message is ever shown; instead, you get our email address to reach us directly."
+            }
+          ]
+        },
+        {
+          "id": "collab",
+          "type": "features",
+          "enabled": true,
+          "title": {
+            "bn": "কীসের জন্য লিখতে পারেন",
+            "en": "What you can write about"
+          },
+          "items": [
+            {
+              "id": "cf1",
+              "icon": "bi bi-lightbulb",
+              "title": {
+                "bn": "বিষয়-প্রস্তাব",
+                "en": "Topic suggestions"
+              },
+              "description": {
+                "bn": "কোন থিম যোগ হোক — জানান।",
+                "en": "Tell us which theme to add."
+              }
+            },
+            {
+              "id": "cf2",
+              "icon": "bi bi-people",
+              "title": {
+                "bn": "সহযোগিতা",
+                "en": "Collaboration"
+              },
+              "description": {
+                "bn": "লেখা, প্রকল্প বা মিডিয়া সহযোগিতা।",
+                "en": "Writing, projects or media partnerships."
+              }
+            },
+            {
+              "id": "cf3",
+              "icon": "bi bi-envelope",
+              "title": {
+                "bn": "সাধারণ জিজ্ঞাসা",
+                "en": "General inquiries"
+              },
+              "description": {
+                "bn": "ওয়েবসাইট বা ব্র্যান্ড সম্পর্কে প্রশ্ন।",
+                "en": "Questions about the site or the brand."
+              }
+            },
+            {
+              "id": "cf4",
+              "icon": "bi bi-hand-thumbs-up",
+              "title": {
+                "bn": "মতামত",
+                "en": "Feedback"
+              },
+              "description": {
+                "bn": "কী ভালো লাগল, কী বদলানো দরকার।",
+                "en": "What works and what could be better."
+              }
+            }
+          ]
+        },
+        {
+          "id": "contact-social",
+          "type": "social",
+          "enabled": true,
+          "title": {
+            "bn": "সোশ্যাল মিডিয়া",
+            "en": "Social media"
+          }
+        }
+      ]
+    }
+  },
+  "policies": {
+    "privacy": {
+      "title": {
+        "bn": "গোপনীয়তা নীতি",
+        "en": "Privacy Policy"
+      },
+      "updated": "2026-12-16",
+      "description": {
+        "bn": "কাণ্ডোলজি কী তথ্য সংগ্রহ করে ও কীভাবে সুরক্ষা করে।",
+        "en": "What information KANDOLOGY collects and how it is protected."
+      },
+      "sections": [
+        {
+          "id": "p1",
+          "heading": {
+            "bn": "আমরা কী তথ্য সংগ্রহ করি",
+            "en": "What we collect"
+          },
+          "body": {
+            "bn": "এই ওয়েবসাইট পড়ার জন্য নিবন্ধনের প্রয়োজন নেই — পাঠক থেকে কোনো ব্যক্তিগত তথ্য সংগ্রহ করা হয় না। পপআপ নোটিশের প্রদর্শন-অভ্যাস (যেমন ‘দেখা হয়েছে’, ‘বন্ধ করা হয়েছে’) এবং থিম/ভাষা পছন্দ আপনার ব্রাউজারের স্টোরেজে সংরক্ষিত হয় — এই তথ্য সার্ভারে যায় না।",
+            "en": "Reading this website requires no registration — we collect no personal data from visitors. Popup display preferences (e.g. “shown”, “dismissed”) and theme/language choices are stored in your browser — this information does not go to a server."
+          }
+        },
+        {
+          "id": "p2",
+          "heading": {
+            "bn": "কুকি ও ব্রাউজার স্টোরেজ",
+            "en": "Cookies and browser storage"
+          },
+          "body": {
+            "bn": "সাইটের প্রয়োজনীয় কুকি ব্যবহৃত হয় (যেমন ভাষা পছন্দ, আর রক্ষণাবেক্ষণ মোডে প্রবেশাধিকারের কুকি)। বিজ্ঞাপন বা ট্র্যাকিং কুকি বর্তমানে ব্যবহৃত হয় না।",
+            "en": "Only essential cookies are used (such as the language preference and the maintenance-access cookie). Advertising or tracking cookies are not currently used."
+          }
+        },
+        {
+          "id": "p3",
+          "heading": {
+            "bn": "তৃতীয় পক্ষের সেবা",
+            "en": "Third-party services"
+          },
+          "body": {
+            "bn": "ছবি ও ফন্ট পাবলিক CDN (jsDelivr, নিজস্ব হোস্টিং) থেকে লোড হয়; এই সেবা চালাতে গিয়ে সাধারণ কারিগরি তথ্য (যেমন রিকোয়েস্ট লগ) প্রক্রিয়া করা হতে পারে। কন্টাক্ট ফর্ম একটি কনফিগার করা ওয়েবহুকে পাঠানো হতে পারে — তখন আপনার দেওয়া নাম, ইমেইল ও বার্তা কেবল উত্তর দেওয়ার কাজে ব্যবহৃত হবে।",
+            "en": "Images and fonts load from public CDNs (jsDelivr and our own hosting); operating those services may involve processing standard technical data (such as request logs). The contact form may be sent to a configured webhook — in that case your name, email and message are used only to reply."
+          }
+        },
+        {
+          "id": "p4",
+          "heading": {
+            "bn": "আপনার নিয়ন্ত্রণ",
+            "en": "Your control"
+          },
+          "body": {
+            "bn": "ব্রাউজার স্টোরেজ মুছলে পপআপ প্রদর্শন-অভ্যাস ও থিম/ভাষা পছন্দ রিসেট হয়। যোগাযোগের তথ্য সংশোধন বা মুছে ফেলার অনুরোধের জন্য ইমেইল করুন।",
+            "en": "Clearing browser storage resets popup preferences and theme/language choices. Email us to request correction or deletion of contact information."
+          }
+        }
+      ]
+    },
+    "terms": {
+      "title": {
+        "bn": "শর্তাবলী",
+        "en": "Terms & Conditions"
+      },
+      "updated": "2026-12-16",
+      "description": {
+        "bn": "কাণ্ডোলজি ওয়েবসাইট ব্যবহারের শর্ত।",
+        "en": "Terms for using the KANDOLOGY website."
+      },
+      "sections": [
+        {
+          "id": "t1",
+          "heading": {
+            "bn": "ব্যবহারের স্বীকৃতি",
+            "en": "Acceptance"
+          },
+          "body": {
+            "bn": "এই ওয়েবসাইট ব্যবহার করলেই আপনি এই শর্তাবলী মানছেন। ব্যক্তিগত, অবাণিজ্যিক পাঠ সবার জন্য খোলা।",
+            "en": "By using this website you accept these terms. Personal, non-commercial reading is open to everyone."
+          }
+        },
+        {
+          "id": "t2",
+          "heading": {
+            "bn": "কনটেন্টের স্বত্ব",
+            "en": "Content rights"
+          },
+          "body": {
+            "bn": "কাণ্ডোলজির মৌলিক লেখা, ডিজাইন ও লোগোর স্বত্ব কাণ্ডোলজির। সূত্র উল্লেখ ও লিংকসহ শেয়ার করা স্বাগত।",
+            "en": "KANDOLOGY's original writing, design and logo belong to KANDOLOGY. Sharing with clear attribution and a link is welcome."
+          }
+        },
+        {
+          "id": "t3",
+          "heading": {
+            "bn": "গ্রহণযোগ্য ব্যবহার",
+            "en": "Acceptable use"
+          },
+          "body": {
+            "bn": "সাইটের নিরাপত্তাব্যবস্থা লঙ্ঘন, অননুমোদিত প্রবেশ বা কনটেন্ট ব্যবহার করে বিভ্রান্তি ছড়ানো নিষিদ্ধ।",
+            "en": "Breaking site security, unauthorised access, or using content to spread confusion is prohibited."
+          }
+        },
+        {
+          "id": "t4",
+          "heading": {
+            "bn": "দায়সীমা",
+            "en": "Limitation of liability"
+          },
+          "body": {
+            "bn": "কনটেন্ট ‘যেমন আছে তেমন’ প্রদান করা হয়। সাইট ব্যবহার থেকে উদ্ভূত পরিণতির জন্য কাণ্ডোলজি আইন দ্বারা সম্ভব সীমার মধ্যে দায়ী নয়।",
+            "en": "Content is provided “as is”. To the extent permitted by law, KANDOLOGY is not liable for outcomes arising from use of the site."
+          }
+        }
+      ]
+    }
+  },
+  "ui": {
+    "bn": {
+      "readMore": "আরও পড়ুন",
+      "viewAll": "সব দেখুন",
+      "categories": "বিভাগসমূহ",
+      "home": "হোম",
+      "faqTitle": "সাধারণ জিজ্ঞাসা",
+      "popupClose": "বন্ধ করুন",
+      "skipToContent": "মূল কন্টেন্টে যান",
+      "followUs": "ফলো করুন",
+      "openMenu": "মেনু খুলুন",
+      "closeMenu": "মেনু বন্ধ করুন",
+      "switchLanguage": "ভাষা পরিবর্তন",
+      "switchTheme": "থিম পরিবর্তন (লাইট/ডার্ক)",
+      "notFoundTitle": "পাতাটি খুঁজে পাওয়া যায়নি",
+      "notFoundHint": "ঠিকানা ভুল হতে পারে অথবা পাতাটি সরানো হয়েছে।",
+      "backHome": "হোমে ফিরুন",
+      "contactFormName": "আপনার নাম",
+      "contactFormEmail": "ইমেইল ঠিকানা",
+      "contactFormSubject": "বিষয়",
+      "contactFormMessage": "আপনার বার্তা",
+      "contactFormSend": "পাঠিয়ে দিন",
+      "contactFormSending": "পাঠানো হচ্ছে…",
+      "contactFormNotConfigured": "ফর্মটি এখনো সার্ভারের সাথে যুক্ত নয় — অনুগ্রহ করে সরাসরি ইমেইল করুন।",
+      "contactFormSuccess": "ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে।",
+      "contactFormError": "বার্তা পাঠানো যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
+      "maintenancePreview": "প্রিভিউ",
+      "policyLastUpdated": "সর্বশেষ হালনাগাদ",
+      "policyAsk": "এই নীতিমালা সম্পর্কে প্রশ্ন থাকলে যোগাযোগ পেজের মাধ্যমে বা সরাসরি ইমেইল করুন।"
+    },
+    "en": {
+      "readMore": "Read more",
+      "viewAll": "View all",
+      "categories": "Categories",
+      "home": "Home",
+      "faqTitle": "Frequently Asked Questions",
+      "popupClose": "Close",
+      "skipToContent": "Skip to content",
+      "followUs": "Follow us",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "switchLanguage": "Switch language",
+      "switchTheme": "Switch theme (light/dark)",
+      "notFoundTitle": "Page not found",
+      "notFoundHint": "The address may be wrong or the page may have moved.",
+      "backHome": "Back to home",
+      "contactFormName": "Your name",
+      "contactFormEmail": "Email address",
+      "contactFormSubject": "Subject",
+      "contactFormMessage": "Your message",
+      "contactFormSend": "Send message",
+      "contactFormSending": "Sending…",
+      "contactFormNotConfigured": "The form is not connected to a backend yet — please email us directly.",
+      "contactFormSuccess": "Thank you! Your message has been sent.",
+      "contactFormError": "Could not send the message. Please try again later.",
+      "maintenancePreview": "Preview",
+      "policyLastUpdated": "Last updated",
+      "policyAsk": "Questions about this policy? Reach us via the contact page or email directly."
+    }
+  }
+}

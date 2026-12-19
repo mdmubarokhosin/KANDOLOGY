@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* KANDOLOGY brand design tokens (Tailwind HSL) */
+    --background: 222 57% 7%;          /* #080F1D dark background */
+    --foreground: 210 40% 98%;         /* white */
+
+    --card: 221 54% 14%;               /* #101D35 deep navy */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 221 54% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 42 91% 57%;             /* #F5B82E primary yellow */
+    --primary-foreground: 221 60% 14%; /* navy on yellow */
+
+    --secondary: 220 54% 20%;          /* #172B4D secondary navy */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 221 40% 16%;
+    --muted-foreground: 220 13% 67%;   /* #8B95A7 muted text */
+
+    --accent: 220 54% 22%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 6 79% 56%;          /* #E94F37 breaking news red */
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 45% 20%;
+    --input: 220 45% 22%;
+    --ring: 42 91% 57%;
+
+    --radius: 0.75rem;
+  }
+
+  /* LIGHT theme — warm editorial off-white with navy ink (class strategy via next-themes). */
+  .light {
+    --background: 45 45% 97%;          /* warm off-white */
+    --foreground: 222 47% 12%;         /* deep navy ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 12%;
+
+    --primary: 42 92% 50%;             /* slightly deeper yellow for contrast on white */
+    --primary-foreground: 222 60% 12%;
+
+    --secondary: 222 35% 92%;
+    --secondary-foreground: 222 47% 15%;
+
+    --muted: 45 30% 91%;
+    --muted-foreground: 222 14% 40%;
+
+    --accent: 45 40% 90%;
+    --accent-foreground: 222 47% 12%;
+
+    --destructive: 6 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 45 25% 85%;
+    --input: 45 25% 80%;
+    --ring: 42 92% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-bengali antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* English pages use Inter as the body face (Bangla pages keep Noto Serif Bengali). */
+  html[lang="en"] body {
+    font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  }
+  html[lang="bn"] body {
+    font-family: var(--font-noto-serif-bengali), "Noto Serif Bengali", serif;
+  }
+
+  /* English text uses Inter */
+  .font-en,
+  [lang="en"] .en-block {
+    font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.85);
+    color: hsl(var(--primary-foreground));
+  }
+}
+
+@layer utilities {
+  .text-gradient-brand {
+    background: linear-gradient(120deg, hsl(var(--primary)) 0%, #ffd970 45%, hsl(var(--primary)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Light theme: deeper amber stops so large display text stays readable on white. */
+  .light .text-gradient-brand {
+    background: linear-gradient(120deg, #b45309 0%, #d97706 45%, #b45309 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  .glow-ring {
+    box-shadow: 0 0 0 1px hsl(var(--primary) / 0.25), 0 20px 60px hsl(var(--primary) / 0.12);
+  }
+
+  .hero-gradient-overlay {
+    background:
+      linear-gradient(180deg, hsl(var(--background) / 0.55) 0%, hsl(var(--background) / 0.75) 60%, hsl(var(--background)) 100%);
+  }
+
+  /* Reduced motion support for CSS animations */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    .animate-ticker,
+    .animate-glow-pulse,
+    .animate-scroll-hint {
+      animation: none !important;
+    }
+  }
+}
